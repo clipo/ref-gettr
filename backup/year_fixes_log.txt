@@ -1,0 +1,35 @@
+YEAR CORRECTIONS LOG
+================================================================================
+
+Total corrections made: 6
+
+
+Title: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter Island)
+Authors: Hunt, Terry L., Lipo, Carl P.
+Changed: 2009 -> 2010
+----------------------------------------
+
+Title: Geochemical and radiometric analyses of archaeological remains from Easter Island's moai (statue) quarry reveal prehistoric timing, provenance, and use of fine-grain basaltic resources
+Authors: Simpson, Dion F., Van Tilburg, Jo Anne
+Changed: 2017 -> 2018
+----------------------------------------
+
+Title: Rapa Nui (Easter Island) monument (ahu) locations explained by freshwater sources
+Authors: DiNapoli, Robert J., Lipo, Carl P.
+Changed: 2018 -> 2019
+----------------------------------------
+
+Title: The myth of AD 1680: New evidence from Hanga Ho'onu, Rapa Nui (Easter Island)
+Authors: Mulrooney, M. A., Ladefoged, T. N.
+Changed: 2010 -> 2009
+----------------------------------------
+
+Title: Weapons of war? Rapa Nui mata'a morphometric analyses
+Authors: Lipo, Carl P., Hunt, Terry L.
+Changed: 2010 -> 2016
+----------------------------------------
+
+Title: Ecological Catastrophe and Collapse: The Myth of 'Ecocide' on Rapa Nui (Easter Island)
+Authors: Hunt, Terry L., Lipo, Carl Philipp
+Changed: 2012 -> 2010
+----------------------------------------

@@ -1,0 +1,131 @@
+MANUSCRIPT FIXES CHECKLIST
+===========================
+
+Instructions: Use Ctrl+F (Cmd+F on Mac) to search for the text in "Find" column.
+              Replace with the corrected citation.
+
+================================================================================
+CHAPTER 1 - THE RAPA NUI ENIGMA (13 fixes)
+================================================================================
+
+[ ] Para 13:  "Hunt and Lipo, 2009" → "Hunt and Lipo, 2010"
+[ ] Para 13:  "Lipo and Hunt, 2009" → "Lipo and Hunt, 2010"
+[ ] Para 13:  "Hunt and Lipo, 2012" → "Hunt and Lipo, 2010"
+[ ] Para 13:  "Simpson et al., 2017" → "Simpson et al., 2018"
+[ ] Para 84:  "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 112: "Diamond (2005, 1995)" → "Diamond (2005)" [remove 1995]
+[ ] Para 112: "Mulrooney et al., 2010" → "Mulrooney et al., 2009"
+[ ] Para 175: Reference list - "Hunt, T.L., Lipo, C.P., 2012" → 2010
+[ ] Para 177: Reference list - "Hunt, T.L., Lipo, C.P., 2009" → 2010
+
+================================================================================
+CHAPTER 2 - HISTORY OF ARCHAEOLOGICAL RESEARCH (6 fixes)
+================================================================================
+
+[ ] Para 99:  "Mulrooney et al. (2014)" → verify if correct or should be 2009
+[ ] Para 172: "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 207: "Mulrooney et al. 2010" → "Mulrooney et al. 2009"
+
+================================================================================
+CHAPTER 6 - ENVIRONMENTAL TRANSFORMATION (1 fix)
+================================================================================
+
+[ ] Para 97:  "Diamond (2005, 1995)" → "Diamond (2005)" [remove 1995]
+
+================================================================================
+CHAPTER 7 - THE ARCHAEOLOGICAL RECORD (15 fixes)
+================================================================================
+
+[ ] Para 213: "Thomson 1889" → "Thomson 1891"
+[ ] Para 320: "Thomson 1889" → "Thomson 1891"
+[ ] Para 364: "Simpson et al. 2017" → "Simpson et al. 2018"
+[ ] Para 462: "Diamond 1995" → "Diamond 2005"
+[ ] Para 471: Check "Lipo et al., 2016" - this is CORRECT (Weapons of war)
+
+================================================================================
+CHAPTER 9 - SUBSISTENCE AND RESOURCES (1 fix)
+================================================================================
+
+[ ] Para 4:   "Diamond 1995" → "Diamond 2005"
+
+================================================================================
+CHAPTER 10 - POPULATION (15 fixes)
+================================================================================
+
+[ ] Para 6:   "Diamond 1995" → "Diamond 2005"
+[ ] Para 11:  "Diamond 2005, 1995" → "Diamond 2005" [remove 1995]
+[ ] Para 16:  "Thomson 1889" → "Thomson 1891"
+[ ] Para 22:  "Diamond 1995" → "Diamond 2005"
+[ ] Para 31:  "Diamond 1995" → "Diamond 2005"
+[ ] Para 33:  "Diamond 1995" → "Diamond 2005"
+[ ] Para 35:  "Diamond 1995" → "Diamond 2005"
+[ ] Para 44:  "Thomson 1889" → "Thomson 1891"
+[ ] Para 122: "Mulrooney et al. 2010" → "Mulrooney et al. 2009"
+[ ] Para 122: "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+
+================================================================================
+CHAPTER 11 - RANO RARAKU (8 fixes)
+================================================================================
+
+[ ] Para 135: "Hunt and Lipo 2012" → "Hunt and Lipo 2010"
+[ ] Para 140: "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 141: "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+
+================================================================================
+CHAPTER 12 - WALKING MOAI AND ROLLING PUKAO (5 fixes)
+================================================================================
+
+[ ] Para 267: "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 304: Check any 2012 Hunt/Lipo refs → should be 2010
+[ ] Para 317: "Thomson 1889" → "Thomson 1891"
+
+================================================================================
+CHAPTER 13 - AHU AND COMMUNITY STRUCTURE (2 fixes)
+================================================================================
+
+[ ] Para 65:  "Thomson 1889" → "Thomson 1891"
+[ ] Para 67:  "Mulrooney et al. 2014" → verify correct or 2009
+
+================================================================================
+CHAPTER 14 - COMMUNITY, COMPETITION, AND COOPERATION (4 fixes)
+================================================================================
+
+[ ] Para 12:  "Diamond 2005, 1995" → "Diamond 2005" [remove 1995]
+[ ] Para 95:  "Diamond 1994" → check if should be 1995 (Discover article)
+
+================================================================================
+CHAPTER 15 - THE COLLAPSE STORY (6 fixes)
+================================================================================
+
+[ ] Para 18:  "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 18:  "Hunt and Lipo 2012" → "Hunt and Lipo 2010"
+
+================================================================================
+CHAPTER 16 - EXPLAINING RAPA NUI (6 fixes)
+================================================================================
+
+[ ] Para 139: "Hunt and Lipo 2012" → "Hunt and Lipo 2010"
+[ ] Para 140: "Lipo et al. 2010" → verify context (may be correct)
+
+================================================================================
+CHAPTER 17 - WHY RAPA NUI MATTERS (2 fixes)
+================================================================================
+
+[ ] Para 51:  "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+[ ] Para 77:  "Simpson 2018" → verify correct
+
+================================================================================
+SUMMARY OF CHANGES
+================================================================================
+
+GLOBAL FIND/REPLACE (use with caution - verify each):
+
+1. "Diamond 1995" → "Diamond 2005" (but keep "Diamond 2005" unchanged)
+2. "Thomson 1889" → "Thomson 1891"
+3. "DiNapoli et al. 2018" → "DiNapoli et al. 2019"
+4. "Hunt and Lipo 2012" → "Hunt and Lipo 2010" (for Ecocide chapter)
+5. "Hunt and Lipo 2009" → "Hunt and Lipo 2010" (for Ecocide chapter)
+6. "Mulrooney et al. 2010" → "Mulrooney et al. 2009" (for AD 1680 paper)
+7. "Simpson et al. 2017" → "Simpson et al. 2018"
+
+================================================================================

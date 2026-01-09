@@ -1,0 +1,2388 @@
+MISSING REFERENCES REPORT
+================================================================================
+
+Total missing citations: 448
+Total ambiguous citations: 721
+
+Unique missing author+year combinations: 333
+================================================================================
+
+MISSING CITATIONS (grouped by author+year):
+--------------------------------------------------------------------------------
+
+
+Adam (1984)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 83
+      Context: "While the NOVA documentary demonstrated that, given the required materials, it is physically possible to move a statue by placing it on rails, it also..."
+
+Addison (1995)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 166
+      Context: "Thus, while frequent crop cycling provided a practical solution to Rapa Nui’s storage limitations, it did not facilitate the type of long-term surplus..."
+
+Alkire (1965)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 93
+      Context: "Once Polynesians settled the atolls of the Central Northern Outliers, continued contact through inter-island voyaging would be critical to their small..."
+
+Allen (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 8
+      Context: "The islands of Wallacea and those adjacent to New Guinea in Near Oceania are visible primarily to one another. Inter-visibility, whether from the shor..."
+
+Allen (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 129
+      Context: "Our systematic evaluation of radiocarbon determinations for reliability substantially shortened the East Polynesian chronology, revealing a remarkably..."
+
+Anderies (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Anderson (1952)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 17
+      Context: "Archaeologists have documented more than 250 Lapita sites, extending from the Bismarck Archipelago and New Guinea in the west to Samoa in the east (Fi..."
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 4
+      Context: "As we described in Chapter 6, Polynesian colonists were 'transporters of landscapes,' bringing their agricultural practices, economic systems, and ass..."
+
+Anderson (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 138
+      Context: "What essentially erased distance for Polynesian seafarers? The seafaring abilities of Polynesians have been the subject of debate for decades. The arg..."
+
+Anderson (2020)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 140
+      Context: "During the discovery and rapid expansion period, East Polynesian voyagers continued their journey and reached the shores of South America. Evidence of..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 147
+      Context: "On genetic and archaeological grounds, we can conclude that Polynesian contact with South America occurred during the initial, rapid discovery and set..."
+
+Ascough (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 43
+      Context: "Marine organisms incorporate carbon from ocean reservoirs, where complex circulation patterns create systematic offsets relative to atmospheric 14C co..."
+
+Atkinson (2002)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 45
+      Context: "Experimental and observational data from rat exclusion zones in Aotearoa further support a model for the significant impact of invasive rats on native..."
+
+Ayers (1971)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 15
+      Context: "Earlier speculations suggested that Polynesians colonized Rapa Nui as early as 300–800 CE (Ayers 1971; Flenley and King 1984; Heyerdahl and Ferdon 196..."
+
+Ayers (1975)
+  Occurrences: 2
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 87
+      Context: "The wild inconsistency in early published rates reveals the fundamental flaws in the method. Evans (1965) proposed a rate of 11.00 μ²/1000 years, whil..."
+    - Chapter 8 - Chronology.docx, paragraph 92
+      Context: "Figure 8.7. Published obsidian hydration rates for Rapa Nui from 1965 to 2013, showing the systematic decline in rates over time. Early rates varied w..."
+
+Ayres (1986)
+  Occurrences: 2
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 320
+      Context: "With poor soils and no permanent streams for irrigation, Rapanui cultivators increasingly relied on lithic-mulched garden systems to sustain their pri..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 630
+      Context: "The use of caves also included food consumption. For example, the activities conducted within AMC 6-357 focused on several specialized tasks (Stevenso..."
+
+Ayres (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 98
+      Context: "The marine environment can be understood as two distinct zones that require different harvesting strategies. Nearshore waters and limited reef habitat..."
+
+Ayres (2019)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 21
+      Context: "Early versions of these ahu structures take two distinctive forms. One of these structures consists of a series of large upright stones arranged in a ..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 128
+      Context: "Across the island and through time, there is evidence of a general shift in stonework techniques, with early ahu featuring more finely worked stone an..."
+
+Bahn (2003)
+  Occurrences: 2
+  Locations:
+    - Chapter 15 - The Collapse Story.docx, paragraph 43
+      Context: "The question "What did the islanders think as they cut down the last tree?" has been endlessly cited in writings on sustainability (Diamond, 2005; Fle..."
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 7
+      Context: "Rapa Nui's ability to sustain a human population for centuries despite its environmental limitations is a testament to its early inhabitants' resilien..."
+
+Bahn (2015)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 11
+      Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+
+Banning (1996)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 121
+      Context: "Archaeological records provide numerous examples of how environmental uncertainty drove the intensification of costly signaling and promoted group-lev..."
+
+Barnes (1939)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 248
+      Context: "To answer these questions rigorously, we would need to demonstrate positioning characteristics that cannot be adequately explained by transport failur..."
+
+Bartruff (2012)
+  Occurrences: 2
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 137
+      Context: "Despite its small size, Rapa Iti differs dramatically from Rapa Nui in one crucial respect: water. While Rapa Nui experiences frequent droughts with h..."
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 139
+      Context: "Early European contact reports suggest Rapa Iti supported populations of 2,000–3,000 on an island less than one-quarter the size of Rapa Nui, implying..."
+
+Basener (2019)
+  Occurrences: 2
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Bayman (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 81
+      Context: "However, the case for Hawai`i may be more complex than what has traditionally been presented as fact. In a recent paper, Bayman and colleagues (2021) ..."
+
+Beaglehole (1969)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 47
+      Context: "The Polynesian rat (Rattus exulans) served as an abundant but supplementary food source, although their numbers declined over time. Captain James Cook..."
+
+Bennett (1931)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 59
+      Context: "The idea that South Americans built moai and ahu pre-dates Heyerdahl’s claim. As early as 1937, for example, ethnographer Alfred Metreáux compared Rap..."
+
+Best (1925)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 160
+      Context: "Like many claims about Rapa Nui, Hamilton uses parallels with other Polynesian societies to strengthen her argument. She references Best's (1925) desc..."
+
+Binford (1972)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 42
+      Context: "The methodological impasse created by the reconstructionist paradigm and its attendant epistemological limitations has profound implications for the t..."
+
+Binford (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 2
+      Context: "The archaeological record constitutes the spatial distribution of artifacts across landscapes, where "artifacts" encompass anything that owes its form..."
+
+Blaauw (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 134
+      Context: "Despite their remarkable finding of mammalian fecal sterols, we urge caution. A critical evaluation of the evidence reveals several limitations that c..."
+
+Blust (1999)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 93
+      Context: "Once Polynesians settled the atolls of the Central Northern Outliers, continued contact through inter-island voyaging would be critical to their small..."
+
+Blust (2019)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 12
+      Context: "Not long after, around 3300 years ago, people associated with an archaeological complex known as Lapita, distinguished by its elaborately decorated po..."
+
+Boone (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 33
+      Context: "Figure 16.1. Theoretical model of costly signaling illustrating the relationship between investment intensity and the associated costs, benefits, and ..."
+
+Bork (2023)
+  Occurrences: 3
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 32
+      Context: "Archaeological and paleoecological investigations have significantly enhanced our understanding of forest cover and human-induced landscape transforma..."
+    - Chapter 6 - Environmental Transformation.docx, paragraph 33
+      Context: "The chronology of Rapa Nui’s deforestation has been reconstructed through multiple lines of evidence, revealing a gradual, human- and rat-driven syner..."
+    - Chapter 6 - Environmental Transformation.docx, paragraph 34
+      Context: "The evidence supports the conclusion that this transformation was deliberate and human-caused. Bork et al. (2023) documented stratigraphic layers cont..."
+
+Boyle (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 139
+      Context: "The nutrient enrichment provided by lithic mulching was particularly significant on an island with inherently poor soil fertility. Geochemical analyse..."
+
+Brousse (1986)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 136
+      Context: "Rapa Iti (also known simply as Rapa) is a small, isolated volcanic island located at the southernmost end of the Austral archipelago in French Polynes..."
+
+Brown (1924)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 5
+      Context: "From the earliest European accounts, one solution readily presented itself: the island must have been far more prosperous in the past. Beginning in th..."
+
+Buckley (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 24
+      Context: "The large number of Lapita individuals from Teouma also provides valuable insights into the lives of these early colonists. Many suffered high levels ..."
+
+Burrows (1937)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 36
+      Context: "Before the advent of subsurface archaeology and radiocarbon dating in the 1950s, researchers constructed the chronological framework for Polynesian pr..."
+
+Carleton (2019)
+  Occurrences: 2
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 17
+      Context: "The first tradition, evolutionary waste theory, emerged from Robert Dunnell's (1989) application of selectionist archaeology to explain stylistic elab..."
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 247
+      Context: "This unified framework also addresses recent theoretical challenges to evolutionary explanations of cultural elaboration. Most significantly, Carleton..."
+
+Carr (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 11
+      Context: "Rapa Nui, however, is far from unique in demonstrating that impressive monuments can emerge without hierarchical control or resource surplus. Recent r..."
+
+Case (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 11
+      Context: "Rapa Nui, however, is far from unique in demonstrating that impressive monuments can emerge without hierarchical control or resource surplus. Recent r..."
+
+Catherine (1998)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 268
+      Context: "Orliac, Catherine (1998). “Données nouvelles sur la composition de la flore de l’île de Pâques.” Journal de la Société des Océanistes 107(2): 135–143..."
+
+Cavalli-Sforza (1981)
+  Occurrences: 2
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 122
+      Context: "Figure 2.9. Three models of cultural evolution: random change, cultural drift, and cultural selection. Each panel depicts the frequency of three cultu..."
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 124
+      Context: "The central panel illustrates cultural drift, where stochastic processes in finite populations lead to systematic deviations from initial trait freque..."
+
+Chang (1968)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 175
+      Context: "Communities, then, are empirically identifiable entities at the settlement level. The community is an aggregate composed of smaller-scale aggregates, ..."
+
+Chapman (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 203
+      Context: "Despite these challenges, osteological evidence confirms that some Rapanui individuals survived into advanced old age. Multiple skeletons exhibit hall..."
+
+Christen (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 134
+      Context: "Despite their remarkable finding of mammalian fecal sterols, we urge caution. A critical evaluation of the evidence reveals several limitations that c..."
+
+Cochrane (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 46
+      Context: "Despite more than three decades of additional extensive field research, Davidson’s observation remains true today. Nevertheless, archaeologists have c..."
+
+Cook (1774)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 258
+      Context: "Figure 13.37 How were Rapanui communities organized? The table compares the Chiefdom model (H₁: island-wide paramount chief, elite control of resource..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 213
+      Context: "Early European observers provided some of the first detailed documentation of these distinctive elements. Captain Cook (1774:250) may have noted these..."
+
+Coupland (1996)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 121
+      Context: "Archaeological records provide numerous examples of how environmental uncertainty drove the intensification of costly signaling and promoted group-lev..."
+
+Cristino (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 3 - Rapa Nui and Europeans.docx, paragraph 78
+      Context: "As a result, Rapa Nui's lessons have often been miscast. Rather than illustrating the dangers of isolated overexploitation, the true story is a stark ..."
+
+Crockford (2002)
+  Occurrences: 3
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 104
+      Context: "The narrative of progressive faunal resource depletion has dominated archaeological interpretations of Rapa Nui's environmental transformation. Diamon..."
+    - Chapter 6 - Environmental Transformation.docx, paragraph 105
+      Context: "In excavations conducted in 1991, Steadman (2006) documented the extinction of at least 24 seabird species and 5 landbird species, which were represen..."
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 38
+      Context: "Fishing technologies were diverse and specialized. Hook-and-line fishing (hau hi) employed hooks (mangai) made from bone (70%), stone (25%), and wood ..."
+
+Cronin (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 25
+      Context: "However, like many newly formed volcanic islands, Hunga Tonga-Hunga Ha'apai's existence proved fleeting. In January 2022, a massive volcanic eruption,..."
+
+Croucher (2010)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 265
+      Context: "An additional line of evidence used to argue that there exists  relationship between the placement of road moai and a broader ritual landscape is the ..."
+
+Dapper (2012)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 318
+      Context: "Scientific integrity demands recognition that our interpretations constitute hypotheses amenable to evaluation, refinement, and potential falsificatio..."
+
+Davis (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 120
+      Context: "In Chapter 10, we discuss population reconstructions derived from multiple empirical sources. Summed probability distributions of 313 radiocarbon date..."
+
+Davletshin (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 92
+      Context: "Wilson’s (1985, 2012, 2014, 2018, 2021) re-writing of East Polynesian language and migration history identifies our “missing homeland” for several rea..."
+
+Decker (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Denham (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 9
+      Context: "Other significant developments in New Guinea would contribute to later developments in Polynesian prehistory. New Guinea is among the few places where..."
+
+Denham (2018)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 9
+      Context: "Other significant developments in New Guinea would contribute to later developments in Polynesian prehistory. New Guinea is among the few places where..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 17
+      Context: "Archaeologists have documented more than 250 Lapita sites, extending from the Bismarck Archipelago and New Guinea in the west to Samoa in the east (Fi..."
+
+Diamond (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 95
+      Context: "The story proved immensely popular, and the ecological catastrophe narrative began to take off in popular accounts and academic literature (Figure 14...."
+
+Dickinson (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 92
+      Context: "Wilson’s (1985, 2012, 2014, 2018, 2021) re-writing of East Polynesian language and migration history identifies our “missing homeland” for several rea..."
+
+Dixon (2015)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 146
+      Context: "The integration of lithic mulching with manavai garden systems created a sophisticated agricultural complex that maximized productivity across differe..."
+
+Donham (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 82
+      Context: "Bayman and colleagues support their critique using several key examples. For example, they argue that the distribution of raw materials from the Mauna..."
+
+Drake (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 53
+      Context: "ᵃ Percentages refer to the quantity of seeds with evidence of rat predation in Drake's (1993) Hawaiian field research...."
+
+Dunnell (1972)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 2
+      Context: "The archaeological record constitutes the spatial distribution of artifacts across landscapes, where "artifacts" encompass anything that owes its form..."
+
+Earle (2015)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 215
+      Context: "Agricultural resource control represents another significant dimension of ahu placement theory, particularly given Rapa Nui's unique agricultural chal..."
+
+Edinborough (2007)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 72
+      Context: "In practice, constructing SPDs involves several methodological steps that affect their interpretation. Individual radiocarbon dates are first calibrat..."
+
+Edinborough (2017)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 74
+      Context: "Recent methodological advances have sought to address some of these limitations. Timpson et al. (2014) developed approaches to incorporate uncertainty..."
+
+Edwards (2010)
+  Occurrences: 2
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 273
+      Context: "While the traditional interpretation of tupa as resource observation towers is well supported by ethnographic and archaeological evidence, recent deca..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 273
+      Context: "While the traditional interpretation of tupa as resource observation towers is well supported by ethnographic and archaeological evidence, recent deca..."
+
+Elias (1958)
+  Occurrences: 2
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 6
+      Context: "For over a century, visitors and scholars alike have speculated on the number of people Rapa Nui might have supported before its supposed collapse. Es..."
+    - Chapter 10 - Population.docx, paragraph 127
+      Context: "We echo the challenge recently given by Boersema and Huele (2019:91). Researchers who insist on continuing to argue for a pre-contact collapse on Rapa..."
+
+Ellison (1994)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 36
+      Context: "Before the advent of subsurface archaeology and radiocarbon dating in the 1950s, researchers constructed the chronological framework for Polynesian pr..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 40
+      Context: "Figure 5.8.  An updated version of the original ‘Orthodox Scenario’ (Kirch 1986; Kirch and Ellison 1994)...."
+
+Emory (1933)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 59
+      Context: "The idea that South Americans built moai and ahu pre-dates Heyerdahl’s claim. As early as 1937, for example, ethnographer Alfred Metreáux compared Rap..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 76
+      Context: "Rectangular courtyards with upright stone slabs are among the earliest marae in the Society Islands (Emory 1933:38-40) and on Necker Island, located n..."
+
+Emory (1937)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 59
+      Context: "The idea that South Americans built moai and ahu pre-dates Heyerdahl’s claim. As early as 1937, for example, ethnographer Alfred Metreáux compared Rap..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 59
+      Context: "The idea that South Americans built moai and ahu pre-dates Heyerdahl’s claim. As early as 1937, for example, ethnographer Alfred Metreáux compared Rap..."
+
+Emory (1946)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 34
+      Context: "Based on cultural and linguistic differences, researchers have long distinguished between West and East Polynesia (Figure 5.6). West Polynesia compris..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 36
+      Context: "Before the advent of subsurface archaeology and radiocarbon dating in the 1950s, researchers constructed the chronological framework for Polynesian pr..."
+
+Empire (2010)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 214
+      Context: "Thus, the language of European missionaries often emphasized darkness and fear and was typical of missionary rhetoric across the Pacific. In Fiji, Met..."
+
+Englert (1974)
+  Occurrences: 1
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 55
+      Context: "For Rano Raraku specifically, Englert (1974:166) counted 276 statues on the volcano's slopes, distinguishing 193 complete or nearly complete examples ..."
+
+Englert (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 196
+      Context: "As discussed in Chapter 5, evidence indicates that South American ancestry is present in the DNA of Polynesians. However, there is no evidence of Sout..."
+
+Everything (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 20
+      Context: "In their groundbreaking work, The Dawn of Everything (2021), Graeber and Wengrow dismantle the dominant narrative that monumental architecture and com..."
+
+Feldman (1981)
+  Occurrences: 2
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 122
+      Context: "Figure 2.9. Three models of cultural evolution: random change, cultural drift, and cultural selection. Each panel depicts the frequency of three cultu..."
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 124
+      Context: "The central panel illustrates cultural drift, where stochastic processes in finite populations lead to systematic deviations from initial trait freque..."
+
+Fenner (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 24
+      Context: "The large number of Lapita individuals from Teouma also provides valuable insights into the lives of these early colonists. Many suffered high levels ..."
+
+Ferdon (1960)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 348
+      Context: "Not all researchers believe that raising pukao involved ramps.  Heyerdahl and Ferdon (1960:110) argue that using a ramp would be a “precarious underta..."
+
+Figueroa (1966)
+  Occurrences: 2
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 71
+      Context: "Following his work with the Norwegian expedition, William Mulloy launched an ambitious field survey program in 1968 (McCoy, 1976; Mulloy and Figueroa,..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 177
+      Context: "Much of the history of archaeological inquiry on Rapa Nui has focused on monumental architecture, including ahu and moai. In 1966, William Mulloy and ..."
+
+Figueroa (1984)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 72
+      Context: "The research team created detailed cartographic documentation of statue locations, ahu architectural layouts, petroglyph distributions, and other arch..."
+
+Figueroa (1989)
+  Occurrences: 1
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 61
+      Context: "As part of the Norwegian Expedition, Skjølsvold and Figueroa (1989) excavated a distinctive stone statue at a locality known as Kanapu, in the southwe..."
+
+Finney (1985)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 194
+      Context: "In September and October 1999, the Hawaiian experimental voyaging canoe Hokule`a, with Nainoa Thompson as master navigator, voyaged from Mangareva to ..."
+
+Fitzpatrick (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 11
+      Context: "In contrast to the primarily inter-visible islands of Near Oceania, Remote Oceania had to be reached by sailing out of sight of land, and in general, ..."
+
+Flannery (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 95
+      Context: "The story proved immensely popular, and the ecological catastrophe narrative began to take off in popular accounts and academic literature (Figure 14...."
+
+Flenley (2003)
+  Occurrences: 2
+  Locations:
+    - Chapter 15 - The Collapse Story.docx, paragraph 43
+      Context: "The question "What did the islanders think as they cut down the last tree?" has been endlessly cited in writings on sustainability (Diamond, 2005; Fle..."
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 7
+      Context: "Rapa Nui's ability to sustain a human population for centuries despite its environmental limitations is a testament to its early inhabitants' resilien..."
+
+Foley (1981)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 182
+      Context: "As shown in the right panel of Figure 13.30, archaeological materials exhibit continuous distributions with varying densities, ranging from intense co..."
+
+French (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 71
+      Context: "The theoretical foundation for using SPDs as demographic proxies rests on several key assumptions. First, the method assumes that sampling of archaeol..."
+
+Fuller (1981)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 174
+      Context: "From an archaeological perspective, it is essential to recognize that our observations of the record are made on multiple scales. There is a continuum..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 175
+      Context: "Communities, then, are empirically identifiable entities at the settlement level. The community is an aggregate composed of smaller-scale aggregates, ..."
+
+Gale (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 92
+      Context: "Wilson’s (1985, 2012, 2014, 2018, 2021) re-writing of East Polynesian language and migration history identifies our “missing homeland” for several rea..."
+
+Garvin (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 19
+      Context: "The formation of Hunga Tonga-Hunga Ha'apai provides a particularly instructive example of this process. In 2015, intense volcanic activity merged two ..."
+
+Gelugne (1986)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 136
+      Context: "Rapa Iti (also known simply as Rapa) is a small, isolated volcanic island located at the southernmost end of the Austral archipelago in French Polynes..."
+
+Genz (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 147
+      Context: "Recent research has revealed surprising complexity in Rapa Nui's relationship with the El Niño-Southern Oscillation (ENSO), the dominant mode of inter..."
+
+Grafen (1990)
+  Occurrences: 2
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 18
+      Context: "The second tradition, costly signaling theory (CST), was originally developed to explain honest communication in biology (Zahavi 1975; Grafen 1990). C..."
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 33
+      Context: "Figure 16.1. Theoretical model of costly signaling illustrating the relationship between investment intensity and the associated costs, benefits, and ..."
+
+Green (2010)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 86
+      Context: "For decades, scholars have framed the development of Polynesian monumental architecture as a diffusion from West Polynesia, particularly from the powe..."
+
+Groucutt (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 85
+      Context: "In DiNapoli et al. (2021), we examined SPD calculations while accounting for uncertainty in both radiocarbon dates and demographic models. We found no..."
+
+Halstead (1989)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 19
+      Context: "The third tradition, bet-hedging and risk management, frames monument construction as a form of insurance against environmental uncertainty (Halstead ..."
+
+Hamilton (2016)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 172
+      Context: "Van Tilburg (2003) has argued that hare paenga were occupied by high-ranking priests and chiefs. She bases this conclusion on both the structural comp..."
+
+He (1777)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 11
+      Context: "Forster pondered how such a flourishing society had been “reduced in number” and deprived of its resources. He (1777:592) was “well convinced that man..."
+
+He (1797)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 47
+      Context: "La Pérouse (1797) first noted this architectural form as distinct from the large platforms on which the moai stood. He (1797:322) wrote, "Instead of t..."
+
+He (1868)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 19
+      Context: "Roussel also documented various oral traditions, including a story about the transport of moai. In these, Roussel recorded the first indigenous accoun..."
+
+He (1891)
+  Occurrences: 3
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 39
+      Context: "William Thomson (1891) conducted the first systematic archaeological investigations of Rapa Nui. In 1886, over a period of 13 days and starting in Coo..."
+    - Chapter 11 - Rano Raraku.docx, paragraph 40
+      Context: "Thomson (1891:494) counted 93 statues inside the crater and 155 on the western exterior slopes. He (1891:494) speculated on the use of ropes to lower ..."
+    - Chapter 11 - Rano Raraku.docx, paragraph 40
+      Context: "Thomson (1891:494) counted 93 statues inside the crater and 155 on the western exterior slopes. He (1891:494) speculated on the use of ropes to lower ..."
+
+He (1919)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 463
+      Context: "Scholars like José Miguel Ramírez have continued to assert the weapon interpretation, arguing that the documentary evidence cannot be dismissed. Ramír..."
+
+He (1940)
+  Occurrences: 2
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 52
+      Context: "Métraux (1940b:292) also remarked that features in the quarry show how the carvers could hollow out areas around a moai as part of the process: “When ..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 204
+      Context: "Since Thomson’s 1866 survey of the island’s ahu, it has been clear that the distribution of communities is not even. For example, while there are inla..."
+
+He (1970)
+  Occurrences: 2
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 55
+      Context: "For Rano Raraku specifically, Englert (1974:166) counted 276 statues on the volcano's slopes, distinguishing 193 complete or nearly complete examples ..."
+    - Chapter 11 - Rano Raraku.docx, paragraph 55
+      Context: "For Rano Raraku specifically, Englert (1974:166) counted 276 statues on the volcano's slopes, distinguishing 193 complete or nearly complete examples ..."
+
+Heyerdahl (1955)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 9
+      Context: "Figure 2.1. Timeline of scientific archaeological research on Rapa Nui, 1886-2020. The progression from systematic documentation to contemporary multi..."
+
+Heyerdahl (1960)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 348
+      Context: "Not all researchers believe that raising pukao involved ramps.  Heyerdahl and Ferdon (1960:110) argue that using a ramp would be a “precarious underta..."
+
+Heyerdahl (1979)
+  Occurrences: 2
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 100
+      Context: "While Rapa Nui is famous for its monumental statues, it also has a rich tradition of small-scale stone sculptures that served distinct cultural functi..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 100
+      Context: "While Rapa Nui is famous for its monumental statues, it also has a rich tradition of small-scale stone sculptures that served distinct cultural functi..."
+
+Heyerdahl (1988)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 334
+      Context: "One alternative interpretation for pukao is that they represent topknots: reddish hair arranged on the top of the head. Métraux (1940: 301) notes this..."
+
+Higham (2006)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 41
+      Context: "Sample integrity is fundamental to reliable dating, requiring closed-system conditions and avoiding post-depositional carbon contamination. Modern pre..."
+
+Himself (1936)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 65
+      Context: "Many accounts in the archaeological literature from around the world suggest that monumental architecture rests on several interconnected assumptions...."
+
+Hiroa (1938)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 94
+      Context: "Adapting from high island to atoll environments would lead to many of the developments that distinguish West and East Polynesia, such as diverse fishi..."
+
+History (1942)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 65
+      Context: "Many accounts in the archaeological literature from around the world suggest that monumental architecture rests on several interconnected assumptions...."
+
+Hogbin (1934)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 82
+      Context: "Archaeologists have conducted limited research on the remote islands of the Northern Outliers. Much of this work took place early in the 20th century...."
+
+Hogg (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 81
+      Context: "Figure 10.4. Top: summed probability distribution (SPD) of normalized radiocarbon dates from Lima et al. (2020); Middle: the same SPD but with non-nor..."
+
+Hogg (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 17
+      Context: "Archaeologists have documented more than 250 Lapita sites, extending from the Bismarck Archipelago and New Guinea in the west to Samoa in the east (Fi..."
+
+Hunt (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 9
+      Context: "Figure 2.1. Timeline of scientific archaeological research on Rapa Nui, 1886-2020. The progression from systematic documentation to contemporary multi..."
+
+Hunt (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 147
+      Context: "Recent research has revealed surprising complexity in Rapa Nui's relationship with the El Niño-Southern Oscillation (ENSO), the dominant mode of inter..."
+
+Hurley (2019)
+  Occurrences: 3
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 91
+      Context: "In contrast, Boersema and Hurley (2019) turned to the most direct line of evidence: the skeletal remains of the island’s past inhabitants. Human bones..."
+    - Chapter 10 - Population.docx, paragraph 97
+      Context: "While Boersema and Hurley (2019) used osteological data to reconstruct Rapa Nui’s demographic past, Alexander Ioannidis and colleagues (2021) approach..."
+    - Chapter 10 - Population.docx, paragraph 110
+      Context: "Figure 10.7. Rapa Nui (Easter Island) single-generation effective population size inferred from Polynesian IBD segments. The graph illustrates the eff..."
+
+Ikehara-Quebral (2001)
+  Occurrences: 3
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 164
+      Context: "Physical anthropologists studying Rapa Nui have applied these methods to address fundamental questions about the island's settlement history. Multivar..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 167
+      Context: "The osteological evidence has proven remarkably consistent across multiple studies spanning several decades. Pietrusewsky and Ikehara-Quebral's (2001)..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 167
+      Context: "The osteological evidence has proven remarkably consistent across multiple studies spanning several decades. Pietrusewsky and Ikehara-Quebral's (2001)..."
+
+Infanzon (1908)
+  Occurrences: 2
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 328
+      Context: "The red scoria cylinders atop moai are first described by Don Felipe González during the Spanish expedition to Rapa Nui in 1770. In his description of..."
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 356
+      Context: "Our analysis of the three-dimensional shapes of the pukao also shows that the bases of many of the pukao have a curious indentation.  The earliest des..."
+
+Injustice (2019)
+  Occurrences: 1
+  Locations:
+    - Chapter 17 - Why Rapa Nui matters.docx, paragraph 80
+      Context: "The impact of such policies, predicated on the assumption that elite control is necessary, has been profound. According to research by Emmanuel Saez a..."
+
+Irwin (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 8
+      Context: "The islands of Wallacea and those adjacent to New Guinea in Near Oceania are visible primarily to one another. Inter-visibility, whether from the shor..."
+
+Irwin (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 94
+      Context: "Adapting from high island to atoll environments would lead to many of the developments that distinguish West and East Polynesia, such as diverse fishi..."
+
+Island (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 94
+      Context: "With Kirch’s interpretative framework and evidence of human-induced ecological change, the pieces for the famous “Easter Island collapse” story were i..."
+
+Jablonowski (1901)
+  Occurrences: 2
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 6
+      Context: "For over a century, visitors and scholars alike have speculated on the number of people Rapa Nui might have supported before its supposed collapse. Es..."
+    - Chapter 10 - Population.docx, paragraph 16
+      Context: "Other early estimates were derived by applying population densities observed on other Polynesian islands to Rapa Nui. Meyer and Jablonowski (1901:6) u..."
+
+James (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 79
+      Context: "Between 1150 and 1350 CE, French cities engaged in a "cathedral arms race" (Bony 1983; Murray 1996; Scott 2003). Chartres Cathedral, begun in 1194, es..."
+
+Jennings (1979)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 36
+      Context: "Before the advent of subsurface archaeology and radiocarbon dating in the 1950s, researchers constructed the chronological framework for Polynesian pr..."
+
+Jordan (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 80
+      Context: "The cost dimension was staggering. The construction of a significant cathedral typically consumes between 25% and 50% of a city's annual revenue for s..."
+
+Kahn (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 66
+      Context: "In East Polynesia, the marae complex is characterized by a more standardized form consisting of a rectangular courtyard (marae or tohua), a raised sto..."
+
+Kahn (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 151
+      Context: "Ioannidis and colleagues (2021:525) find their independent dating for the settlement of East Polynesia closely matches the chronology we established f..."
+
+Kandler (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 82
+      Context: "In our approach to Rapa Nui archaeology, we adopt an explicitly evolutionary perspective on the archaeological record, one developed by Robert Dunnell..."
+
+Kantner (1999)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 121
+      Context: "Archaeological records provide numerous examples of how environmental uncertainty drove the intensification of costly signaling and promoted group-lev..."
+
+Kayser (2008)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 178
+      Context: "Genome-wide analyses using hundreds of thousands of single-nucleotide polymorphisms (SNPs) have refined our understanding of Polynesian population str..."
+
+Kealy (2017)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 8
+      Context: "The islands of Wallacea and those adjacent to New Guinea in Near Oceania are visible primarily to one another. Inter-visibility, whether from the shor..."
+
+Kennedy (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 19
+      Context: "The formation of Hunga Tonga-Hunga Ha'apai provides a particularly instructive example of this process. In 2015, intense volcanic activity merged two ..."
+
+Kinaston (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 24
+      Context: "The large number of Lapita individuals from Teouma also provides valuable insights into the lives of these early colonists. Many suffered high levels ..."
+
+Kings (2010)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 78
+      Context: "Sahlins's framework is evident in Kirch’s interpretations of Pacific Island societies, particularly in works such as How Chiefs Became Kings (2010) an..."
+
+Kirch (1982)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 17
+      Context: "The concept of transported landscapes was first noted by ethnobotanist Edgar Anderson in 1952, who observed that humans “unconsciously as well as deli..."
+
+Kirch (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 4
+      Context: "As we described in Chapter 6, Polynesian colonists were 'transporters of landscapes,' bringing their agricultural practices, economic systems, and ass..."
+
+Kirch (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 66
+      Context: "In East Polynesia, the marae complex is characterized by a more standardized form consisting of a rectangular courtyard (marae or tohua), a raised sto..."
+
+Kirch (2023)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 117
+      Context: "Regarding our chronology for Rapa Nui, Kirch (2010; Kirch and McCoy 2023:76) has challenged our 1200 CE chronology, arguing that dates from earlier ex..."
+
+Kirksey (2003)
+  Occurrences: 3
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 22
+      Context: "By the 1990s, the idea of a massive pre-contact population decline had become accepted. Cohen (1995:357) summarized the trajectory of Rapa Nui’s popul..."
+    - Chapter 10 - Population.docx, paragraph 31
+      Context: "While these population estimates are speculative, they follow several basic algorithms. The first set of estimates (e.g., Mulloy 1974; Kirch 1984:274;..."
+    - Chapter 10 - Population.docx, paragraph 33
+      Context: "While these population estimates remain speculative, they tend to follow recurring methodological patterns. One of the most pervasive approaches—seen ..."
+
+Kirtley (1971)
+  Occurrences: 3
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 70
+      Context: "Drawing on the detailed work of Kirtley (1971), we undertook a quantitative analysis of the large body of data of distinctive motifs from traditional ..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 79
+      Context: "Ontong Java-Nukumanu and other Outliers, such as Rennel, Bellona, Tikopia, and Kapingamarangi, share seven motifs exclusively with East Polynesia. How..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 84
+      Context: "Figure 5.13. Cladogram showing relationships among Polynesian islands based on shared narrative motifs, as identified by Kirtley (1971). The dendrogra..."
+
+Kolb (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Kolb (1999)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Kus (1977)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 62
+      Context: "The idea that society requires direction from “elites” has become a dominant theme in much archaeological literature when explaining the emergence of ..."
+
+Lara (2018)
+  Occurrences: 3
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 11
+      Context: "The geological birth of Rapa Nui began dramatically approximately a million years ago, when massive submarine volcanic eruptions first breached the su..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 12
+      Context: "Recent research indicates that Poike, the easternmost and oldest volcano, emerged nearly one million years ago, laying the initial cornerstone for wha..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 12
+      Context: "Recent research indicates that Poike, the easternmost and oldest volcano, emerged nearly one million years ago, laying the initial cornerstone for wha..."
+
+Laval (1968)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 34
+      Context: "When Roussel arrived on Rapa Nui in March 1866, he brought not only his Mangarevan linguistic competence and conceptual framework but also three Manga..."
+
+Lee (1987)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 407
+      Context: "Olivine-rich dunite and pyroxenite, although exceedingly rare in ahu contexts, have been documented in specialized ritual features integrated into spe..."
+
+Leisl (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 67
+      Context: "Pavel’s method of transport has not convinced everyone that this approach truly replicated how Rapanui moved these giant monuments. There is at least ..."
+
+Lewis (1978)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 196
+      Context: "Rapa Nui is a tiny, remote target in the vast southeastern Pacific. Voyage simulations have shown that even when sailing into the area, seafarers ofte..."
+
+Lightfoot (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 313
+      Context: "Lithic mulching, the deliberate use of stones to cover or mix into soil, represented a key agricultural innovation uniquely adapted to Rapa Nui's envi..."
+
+Liller (1987)
+  Occurrences: 2
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 162
+      Context: "Thus, ahu may exhibit traits associated with celestial events. Ahu Huri A Urenga, for example, is a commonly used example of how ahu are astronomicall..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 163
+      Context: "William Liller (1987) suggests that substantial statistical evidence indicates that ahu were built with astronomical intent. To support this claim, Li..."
+
+Linton (1925)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 129
+      Context: "Puna Pau is a small volcanic crater that has been used as a source of red scoria for pukao, the “hats” added to the tops of some moai. The quarry at P..."
+
+Lipo (1995)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 118
+      Context: "Unlike culture history, evolutionary archaeology rejects essentialist thinking and emphasizes the importance of variation within populations. Rather t..."
+
+Lipo (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 9
+      Context: "Figure 2.1. Timeline of scientific archaeological research on Rapa Nui, 1886-2020. The progression from systematic documentation to contemporary multi..."
+
+Lipo (2012)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 174
+      Context: "In 2012, we published our model for moai transport, along with the associated evidence (Lipo et al., 2012). The paper presented details of our observa..."
+
+Lipson (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 12
+      Context: "Not long after, around 3300 years ago, people associated with an archaeological complex known as Lapita, distinguished by its elaborately decorated po..."
+
+Lipson (2020)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 12
+      Context: "Not long after, around 3300 years ago, people associated with an archaeological complex known as Lapita, distinguished by its elaborately decorated po..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+
+Liu (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 11
+      Context: "In contrast to the primarily inter-visible islands of Near Oceania, Remote Oceania had to be reached by sailing out of sight of land, and in general, ..."
+
+Loret (2003)
+  Occurrences: 3
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 22
+      Context: "By the 1990s, the idea of a massive pre-contact population decline had become accepted. Cohen (1995:357) summarized the trajectory of Rapa Nui’s popul..."
+    - Chapter 10 - Population.docx, paragraph 31
+      Context: "While these population estimates are speculative, they follow several basic algorithms. The first set of estimates (e.g., Mulloy 1974; Kirch 1984:274;..."
+    - Chapter 10 - Population.docx, paragraph 33
+      Context: "While these population estimates remain speculative, they tend to follow recurring methodological patterns. One of the most pervasive approaches—seen ..."
+
+Losos (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 31
+      Context: "Area effects constitute the third central principle, suggesting that larger islands support biodiversity through several mechanisms (Losos and Ricklef..."
+
+Lyman (2008)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 107
+      Context: "Skjølsvold's 1986-1988 excavations prove particularly valuable as they employ three quantification methods: weight (7,130.9 g total), MNI (7,315 indiv..."
+
+Lynas (2007)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 95
+      Context: "The story proved immensely popular, and the ecological catastrophe narrative began to take off in popular accounts and academic literature (Figure 14...."
+
+Lynott (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 11
+      Context: "Rapa Nui, however, is far from unique in demonstrating that impressive monuments can emerge without hierarchical control or resource surplus. Recent r..."
+
+Madsen (1999)
+  Occurrences: 2
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 19
+      Context: "The third tradition, bet-hedging and risk management, frames monument construction as a form of insurance against environmental uncertainty (Halstead ..."
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 232
+      Context: "From the perspective of bet-hedging theory (Madsen et al., 1999), the lower reproductive output resulting from monument investment reduces the varianc..."
+
+Malthus (1890)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 45
+      Context: "An additional flaw in these estimates is the assumption that population size is directly determined by resource abundance. That is, the island’s carry..."
+
+Mann (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 666
+      Context: "Regarding the paleobotanical evidence, the presence of the Chilean wine palm (Jubaea chilensis) at Ava Ranga Uka A Toroke Hau aligns with a well-estab..."
+
+Martinsson-Wallin (1998)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 95
+      Context: "Between 1978 and 1980, Sergio restored Ahu Nau Nau, a well-preserved series of platforms and moai located on Anakena Beach. Our collaborative work foc..."
+
+Martinsson-Wallin (2002)
+  Occurrences: 3
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 104
+      Context: "The narrative of progressive faunal resource depletion has dominated archaeological interpretations of Rapa Nui's environmental transformation. Diamon..."
+    - Chapter 6 - Environmental Transformation.docx, paragraph 105
+      Context: "In excavations conducted in 1991, Steadman (2006) documented the extinction of at least 24 seabird species and 5 landbird species, which were represen..."
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 38
+      Context: "Fishing technologies were diverse and specialized. Hook-and-line fishing (hau hi) employed hooks (mangai) made from bone (70%), stone (25%), and wood ..."
+
+Martinsson-Wallin (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 214
+      Context: "The relationship between ahu and marine resources has been a focal point of scholarly discourse since the early archaeological investigations of the i..."
+
+Matu'a (1948)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 99
+      Context: "Father Sebastian Englert, a Capuchin missionary who lived on Rapa Nui from 1935 to 1969, similarly documented oral traditions through a distinctly Chr..."
+
+McCormac (2004)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 27
+      Context: "Calibration curves such as IntCal for the Northern Hemisphere and SHCal for the Southern Hemisphere convert radiocarbon measurements into calendar dat..."
+
+McCoy (2023)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 117
+      Context: "Regarding our chronology for Rapa Nui, Kirch (2010; Kirch and McCoy 2023:76) has challenged our 1200 CE chronology, arguing that dates from earlier ex..."
+
+McGlone (1999)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 124
+      Context: "Matt McGlone, Janet Wilmshurst, and their colleagues developed an independent approach to resolving the chronology debate for Aotearoa (McGlone and Wi..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 125
+      Context: "Wilmshurst and colleagues (2008b) also sought to reevaluate Holdaway’s oldest sites by collecting additional rat bones for further dating. Like the ra..."
+
+McWethy (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 29
+      Context: "The transported landscape model has profound ecological implications, well attested by paleoenvironmental evidence in Polynesia. As humans replaced na..."
+
+Melander (2020)
+  Occurrences: 2
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 61
+      Context: "Heyerdahl's engagement with diffusionist theories and racialized scenarios has drawn significant scrutiny for its racialized elements. While there is ..."
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 63
+      Context: "While Heyerdahl adhered to an essentialist view of human migration that emphasized racial hierarchies, he also engaged with scientific institutions an..."
+
+Merico (2017)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Meyer (1901)
+  Occurrences: 2
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 6
+      Context: "For over a century, visitors and scholars alike have speculated on the number of people Rapa Nui might have supported before its supposed collapse. Es..."
+    - Chapter 10 - Population.docx, paragraph 16
+      Context: "Other early estimates were derived by applying population densities observed on other Polynesian islands to Rapa Nui. Meyer and Jablonowski (1901:6) u..."
+
+Millerstrom (2001)
+  Occurrences: 4
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 581
+      Context: "Rapa Nui rock art imagery is deeply embedded in themes found throughout Eastern Polynesia. The birdman imagery, while uniquely elaborated on Rapa Nui,..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 581
+      Context: "Rapa Nui rock art imagery is deeply embedded in themes found throughout Eastern Polynesia. The birdman imagery, while uniquely elaborated on Rapa Nui,..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 583
+      Context: "The spatial organization of rock art in Eastern Polynesia reveals interesting patterns. While Rapa Nui exhibits dense concentrations of petroglyphs at..."
+    ... and 1 more occurrences
+
+Millerstrom (2006)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Milliner (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 25
+      Context: "However, like many newly formed volcanic islands, Hunga Tonga-Hunga Ha'apai's existence proved fleeting. In January 2022, a massive volcanic eruption,..."
+
+Montenegro (2016)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 8
+      Context: "The island's extreme isolation also reduced the likelihood that subsequent voyages would introduce additional species or replenish failed introduction..."
+
+Morrison (2011)
+  Occurrences: 3
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 168
+      Context: "Research on kin-structured populations provides insight into how relatively egalitarian societies regulate fertility in response to resource limitatio..."
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 96
+      Context: "Landscape archaeology approaches have gained particular prominence through the collaborative work of Christopher Stevenson, Thegn Ladefoged, and Sonia..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 249
+      Context: "While early explorers and ethnographers established the basic principles of earth oven cooking on Rapa Nui, subsequent archaeological investigations h..."
+
+Mulloy (1962)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 25
+      Context: "The upright style of ahu often precedes that of the platform image, as the uprights are visible in the first phase of construction. The upright-style ..."
+
+Mulloy (1965)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Mulloy (1966)
+  Occurrences: 1
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 71
+      Context: "Following his work with the Norwegian expedition, William Mulloy launched an ambitious field survey program in 1968 (McCoy, 1976; Mulloy and Figueroa,..."
+
+Mulrooney (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Mulrooney (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 203
+      Context: "There are also 614 rectangular houses reported island-wide, with a majority clustered on the upper eastern slopes of Terevaka (McCoy 1976; Mulrooney e..."
+
+Mulrooney (2024)
+  Occurrences: 2
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 344
+      Context: "The distribution of obsidian artifacts across Rapa Nui's archaeological landscape provides insights into the social organization of resource procureme..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 344
+      Context: "The distribution of obsidian artifacts across Rapa Nui's archaeological landscape provides insights into the social organization of resource procureme..."
+
+Narratives (1971)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 69
+      Context: "Bacil F. Kirtley's monumental A Motif-Index of Traditional Polynesian Narratives (1971) catalogued thousands of narrative elements across Polynesian s..."
+
+Nathan (2008)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 19
+      Context: "The formation of Hunga Tonga-Hunga Ha'apai provides a particularly instructive example of this process. In 2015, intense volcanic activity merged two ..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 29
+      Context: "Distance effects, a fundamental concept in theory, posit that immigration rates for plants and animals decrease logarithmically with increasing isolat..."
+
+Navarro (2017)
+  Occurrences: 6
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 152
+      Context: "Rapa Nui has a varied mortuary tradition, unique in the broader Polynesian context. The ahu, many of which feature giant moai, also served as cemeteri..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 157
+      Context: "Rapa Nui funerary customs involved both primary burials, in which the whole body was interred soon after death, and secondary burials, which were mult..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 157
+      Context: "Rapa Nui funerary customs involved both primary burials, in which the whole body was interred soon after death, and secondary burials, which were mult..."
+    ... and 3 more occurrences
+
+Neiman (1997)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 33
+      Context: "Figure 16.1. Theoretical model of costly signaling illustrating the relationship between investment intensity and the associated costs, benefits, and ..."
+
+Neiman (1998)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 231
+      Context: "From the perspective of costly signaling theory (Neiman 1998; Zahavi 1975), this same investment serves as an honest signal of the community's capacit..."
+
+Niespolo (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 135
+      Context: "Second, regional archaeological records currently provide limited corroboration for such early colonization dates in the Southern Cook Islands. Althou..."
+
+Nunn (2007)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 168
+      Context: "The period of initial colonization and early settlement on Rapa Nui coincided with a pronounced shift toward wetter conditions. Beginning around 1200 ..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 169
+      Context: "This wet phase aligns with broader regional climate patterns. Across the Pacific, the centuries around 1300 CE saw cooler and damper conditions, a phe..."
+
+O'Connell (2015)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 5
+      Context: "As Robin Dennell (2020:173) described, “Wallacea deserves a special place in accounts of our success as a colonizing species because it was the first ..."
+
+O'Shea (1989)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 19
+      Context: "The third tradition, bet-hedging and risk management, frames monument construction as a form of insurance against environmental uncertainty (Halstead ..."
+
+Others (1998)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 63
+      Context: "The revival of group selection theory, long dismissed by evolutionary biologists following the critiques of Williams (1966) and others, was driven by ..."
+
+Pakandam (2009)
+  Occurrences: 3
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 11
+      Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+    - Chapter 10 - Population.docx, paragraph 31
+      Context: "While these population estimates are speculative, they follow several basic algorithms. The first set of estimates (e.g., Mulloy 1974; Kirch 1984:274;..."
+    - Chapter 10 - Population.docx, paragraph 33
+      Context: "While these population estimates remain speculative, they tend to follow recurring methodological patterns. One of the most pervasive approaches—seen ..."
+
+Palencia-Madrid (2019)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 177
+      Context: "Y-chromosome variation reveals a complementary but distinct pattern of male-mediated gene flow. Western and Eastern Polynesian populations predominant..."
+
+Palmisano (2017)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 74
+      Context: "Recent methodological advances have sought to address some of these limitations. Timpson et al. (2014) developed approaches to incorporate uncertainty..."
+
+Parkinson (1897)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 82
+      Context: "Archaeologists have conducted limited research on the remote islands of the Northern Outliers. Much of this work took place early in the 20th century...."
+
+Parkinson (1999)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 94
+      Context: "Adapting from high island to atoll environments would lead to many of the developments that distinguish West and East Polynesia, such as diverse fishi..."
+
+Pascua (1981)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 81
+      Context: "The Norwegian Expedition of 1955–56 additionally established precedents for Chilean-led archaeological research programs on Rapa Nui. During the 1960s..."
+
+Patrico (2016)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 98
+      Context: "The marine environment can be understood as two distinct zones that require different harvesting strategies. Nearshore waters and limited reef habitat..."
+
+Pavel (1990)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 73
+      Context: "To address the persistent question of moai transport, Heyerdahl organized a practical demonstration of moai erection techniques at Anakena Beach. The ..."
+
+Pavel (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 351
+      Context: "Archaeologists have conducted several physical experiments to evaluate the physical requirements of raising a pukao to the top of a moai. In 1986, Pav..."
+
+Peacock (1991)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 248
+      Context: "To answer these questions rigorously, we would need to demonstrate positioning characteristics that cannot be adequately explained by transport failur..."
+
+Petchey (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 44
+      Context: "The marine reservoir effect varies both spatially and temporally in complex ways. Even microregional variations can be significant: shells from one ar..."
+
+Petchy (2020)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 140
+      Context: "During the discovery and rapid expansion period, East Polynesian voyagers continued their journey and reached the shores of South America. Evidence of..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 147
+      Context: "On genetic and archaeological grounds, we can conclude that Polynesian contact with South America occurred during the initial, rapid discovery and set..."
+
+Pezzey (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Pietrusewsky (2001)
+  Occurrences: 3
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 164
+      Context: "Physical anthropologists studying Rapa Nui have applied these methods to address fundamental questions about the island's settlement history. Multivar..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 167
+      Context: "The osteological evidence has proven remarkably consistent across multiple studies spanning several decades. Pietrusewsky and Ikehara-Quebral's (2001)..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 167
+      Context: "The osteological evidence has proven remarkably consistent across multiple studies spanning several decades. Pietrusewsky and Ikehara-Quebral's (2001)..."
+
+Pietrusewsky (2019)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 166
+      Context: "Recent technological advances have further enhanced morphological analyses through high-resolution 3D laser scanning. Pietrusewsky et al. (2019) condu..."
+
+Plank (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 18
+      Context: "The formation of a new landmass in Tonga exemplifies the powerful forces that shape oceanic islands. When underwater volcanoes erupt, they create new ..."
+
+Polet (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 154
+      Context: "Burials on Rapa Nui are found in several distinct contexts. Many burials were placed within ahu platforms. In the early period (c. 13th–15th centuries..."
+
+Polet (2012)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 17
+      Context: "A third-isotope study by Polet (2012) found that, on average, 36% of the dietary proteins consumed by ancient Rapanui came from marine sources. Her re..."
+
+Ponting (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 95
+      Context: "The story proved immensely popular, and the ecological catastrophe narrative began to take off in popular accounts and academic literature (Figure 14...."
+
+Popper (1959)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 65
+      Context: "Another critical aspect of posing testable claims is adopting what Karl Popper (1959) termed the criterion of falsifiability. A claim is scientific if..."
+
+Posth (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+
+Poverty (1981)
+  Occurrences: 1
+  Locations:
+    - Chapter 17 - Why Rapa Nui matters.docx, paragraph 79
+      Context: "The implications of this insight extend far beyond archaeological interest, directly challenging contemporary justifications for wealth concentration ..."
+
+Powell (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 256
+      Context: "The effects of cultural drift are amplified in small populations through what Henrich (2004) terms the "treadmill of cultural loss." This amplificatio..."
+
+Powell (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 82
+      Context: "In our approach to Rapa Nui archaeology, we adopt an explicitly evolutionary perspective on the archaeological record, one developed by Robert Dunnell..."
+
+Price (2004)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 30
+      Context: "Configurational effects represent another crucial aspect of island biogeography theory. These effects describe how the spatial arrangement of islands ..."
+
+Reich (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 30
+      Context: "Figure 5.5. Migrations into the Pacific, based on aDNA studies, indicate admixture between Austronesian and Papuan populations (Skoglund et al., 2016;..."
+
+Reich (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+
+Reimer (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 26
+      Context: "The elegantly simple decay principle encounters significant complications in practice. Atmospheric 14C production varies with solar activity, geomagne..."
+
+Reuveny (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Richards (2011)
+  Occurrences: 2
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 243
+      Context: "Richards et al. (2011), Seager Thomas et al. (2023), and Cauwe and De Dapper (2022, 2015) present a speculative interpretation of the road moai distri..."
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 263
+      Context: "The ceremonial placement hypothesis can be re-evaluated through this spatial analysis. The concentration of statues near the quarry peaks sharply and ..."
+
+Rick (1987)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 68
+      Context: "Summed probability distributions (SPDs) of radiocarbon dates have emerged as a proxy method for reconstructing demographic trends in prehistoric popul..."
+
+Ricklefs (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 31
+      Context: "Area effects constitute the third central principle, suggesting that larger islands support biodiversity through several mechanisms (Losos and Ricklef..."
+
+Rieth (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 46
+      Context: "Despite more than three decades of additional extensive field research, Davidson’s observation remains true today. Nevertheless, archaeologists have c..."
+
+Rivers (1920)
+  Occurrences: 3
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 333
+      Context: "What pukao represented historically is not entirely clear. The 1770 Spanish observers and most subsequent visitors referred to these objects as “crown..."
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 333
+      Context: "What pukao represented historically is not entirely clear. The 1770 Spanish observers and most subsequent visitors referred to these objects as “crown..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 83
+      Context: "The term "pukao" was introduced into academic discourse by Métraux (1971:301), who drew parallels between these monumental cylinders and a hairstyle c..."
+
+Roman (2017)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Roullier (2013)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 140
+      Context: "During the discovery and rapid expansion period, East Polynesian voyagers continued their journey and reached the shores of South America. Evidence of..."
+
+Roussel (1866)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 25
+      Context: "In the late 19th century, Europeans began to examine more closely the details of the technology used to move the moai from the quarry to their positio..."
+
+Routledge (1914)
+  Occurrences: 2
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 9
+      Context: "Figure 2.1. Timeline of scientific archaeological research on Rapa Nui, 1886-2020. The progression from systematic documentation to contemporary multi..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 691
+      Context: "Simpson and Dussubieux (2018) conducted trace-element analysis of residues from taheta located near ceremonial contexts, identifying mineral pigments ..."
+
+Routledge (1920)
+  Occurrences: 3
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 34
+      Context: "However, upright and platform styles are not the island's only ahu forms.  Other forms exist, such as ahu poe-poe and semi-pyramidal ahu. Ahu Poe Poe ..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 41
+      Context: "Although we lack sufficient radiocarbon dates associated with construction events at Ahu Poe Poe, these forms were likely constructed primarily after ..."
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 48
+      Context: "Katherine Routledge (1920:195) noted similar aspects of these forms of ahu: ..."
+
+Routledge (1998)
+  Occurrences: 2
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 343
+      Context: "Based on their round shape, it is reasonable to conclude that Rapanui transported these red scoria bodies from Puna Pau to many points around the isla..."
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 345
+      Context: "While the mechanism for pukao transportation across the island is relatively unambiguous, researchers and visitors have long speculated on how pukao w..."
+
+Saez (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 15
+      Context: "What we see of Rapa Nui today represents only the tiny visible peak of an enormous submarine mountain. The island is merely the summit of a massive vo..."
+
+Sahlins (1985)
+  Occurrences: 2
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 215
+      Context: "A good example of transforming complex cultural practices into tales of savage violence is evident in the accounts of Hawaiian missionaries. Hiram Bin..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 578
+      Context: "Incorporating European ship imagery into the petroglyphic corpus exemplifies indigenous agency in responding to colonial encounters. Rather than passi..."
+
+Sand (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 18
+      Context: "Voyaging skills led to the discovery and colonization of islands, and these early islanders sailed extensively to exchange pottery, obsidian, chert, a..."
+
+Scaglion (2005)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 142
+      Context: "Given their proven maritime skills, Polynesians likely reached South America and returned to Polynesia. In addition to the physical challenges that en..."
+
+Schmid (2019)
+  Occurrences: 1
+  Locations:
+    - Chapter 8 - Chronology.docx, paragraph 16
+      Context: "Recent advances in Bayesian statistical modeling have transformed collections of individual dates into integrated chronological frameworks. By incorpo..."
+
+Schofield (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 19
+      Context: "The formation of Hunga Tonga-Hunga Ha'apai provides a particularly instructive example of this process. In 2015, intense volcanic activity merged two ..."
+
+Schubel (1989)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 76
+      Context: "The seabird community fared somewhat better, though it too experienced significant declines. Several species that once nested on the main island now s..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 76
+      Context: "The seabird community fared somewhat better, though it too experienced significant declines. Several species that once nested on the main island now s..."
+
+Shaw (2022)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 12
+      Context: "Not long after, around 3300 years ago, people associated with an archaeological complex known as Lapita, distinguished by its elaborately decorated po..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 17
+      Context: "Archaeologists have documented more than 250 Lapita sites, extending from the Bismarck Archipelago and New Guinea in the west to Samoa in the east (Fi..."
+
+She (1919)
+  Occurrences: 2
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 43
+      Context: "In 1914, Katherine Routledge arrived from England as the leader of the Mana Expedition.  Her archaeological work at Rano Raraku provided the first com..."
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 35
+      Context: "Urged on by the members of the British Museum and the Royal Anthropological Institute of Great Britain and Ireland, William Scoresby Routledge and Kat..."
+
+She (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 144
+      Context: "The existence of this category reflects multiple intersecting factors that complicate archaeological classification on Rapa Nui. First, the physical c..."
+
+Shennan (2001)
+  Occurrences: 2
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 254
+      Context: "Contrary to what one might assume for a small island like Rapa Nui, archaeological evidence suggests that individual communities were relatively small..."
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 125
+      Context: "As shown in time steps 1-5, where blue traits predominate, random sampling can drive fixation in small populations. Similarly, cultural drift can expl..."
+
+Shennan (2007)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 72
+      Context: "In practice, constructing SPDs involves several methodological steps that affect their interpretation. Individual radiocarbon dates are first calibrat..."
+
+Shepardson (2006)
+  Occurrences: 2
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 79
+      Context: "n 2000, Britton Shepardson, then a graduate student at the University of Hawai'i working under the supervision of Terry Hunt, began systematic survey ..."
+    - Chapter 11 - Rano Raraku.docx, paragraph 79
+      Context: "n 2000, Britton Shepardson, then a graduate student at the University of Hawai'i working under the supervision of Terry Hunt, began systematic survey ..."
+
+Sheppard (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 18
+      Context: "Voyaging skills led to the discovery and colonization of islands, and these early islanders sailed extensively to exchange pottery, obsidian, chert, a..."
+
+Shoda (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 85
+      Context: "In DiNapoli et al. (2021), we examined SPD calculations while accounting for uncertainty in both radiocarbon dates and demographic models. We found no..."
+
+Simpson (2009)
+  Occurrences: 2
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 11
+      Context: "Many others have made similar claims. In his study of ahu, Stevenson (2002:222) suggests that the largest and most complex structures "could only be b..."
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 139
+      Context: "Additionally, the core argument of Simpson (2009) and colleagues, that the presence of specialized production and organized resource management implie..."
+
+Simpson (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 71
+      Context: "The theoretical foundation for using SPDs as demographic proxies rests on several key assumptions. First, the method assumes that sampling of archaeol..."
+
+Sober (1998)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 235
+      Context: "The conditions that favor group-level selection are precisely those that characterized Rapa Nui: small group size, limited intergroup migration, and i..."
+
+Socialism (1942)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 54
+      Context: "While first expressed during the Enlightenment, classical economists have continued this perspective in the fundamental premise that humans are self-i..."
+
+Specht (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 12
+      Context: "Not long after, around 3300 years ago, people associated with an archaeological complex known as Lapita, distinguished by its elaborately decorated po..."
+
+Spriggs (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 23
+      Context: "In late 2003, a series of events led to the discovery of the Teouma Lapita site on the island of Efate, Vanuatu. Six seasons of excavation revealed a ..."
+
+Spriggs (2015)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 215
+      Context: "Agricultural resource control represents another significant dimension of ahu placement theory, particularly given Rapa Nui's unique agricultural chal..."
+
+Spriggs (2016)
+  Occurrences: 3
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 15
+      Context: "Lapita communities established new colonies across Near Oceania, primarily on the peripheries of Papuan territories, and subsequently expanded into th..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 15
+      Context: "Lapita communities established new colonies across Near Oceania, primarily on the peripheries of Papuan territories, and subsequently expanded into th..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 25
+      Context: "Lapita colonists had expanded rapidly, discovering and settling islands from the Bismarcks to Samoa. Lapita reached what must have seemed to be the wo..."
+
+Spriggs (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+
+Spriggs (2022)
+  Occurrences: 3
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 18
+      Context: "Voyaging skills led to the discovery and colonization of islands, and these early islanders sailed extensively to exchange pottery, obsidian, chert, a..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 26
+      Context: "Spriggs (2022:212-13) considers what happened next. Near Oceanian Papuans were drawn into the Lapita venture of migrating to islands over the horizon,..."
+
+Stasack (1999)
+  Occurrences: 3
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 581
+      Context: "Rapa Nui rock art imagery is deeply embedded in themes found throughout Eastern Polynesia. The birdman imagery, while uniquely elaborated on Rapa Nui,..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 583
+      Context: "The spatial organization of rock art in Eastern Polynesia reveals interesting patterns. While Rapa Nui exhibits dense concentrations of petroglyphs at..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 584
+      Context: "The association between rock art and water sources represents another shared pattern. On Rapa Nui, petroglyphs often occur near freshwater seeps and s..."
+
+Steadman (1989)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 76
+      Context: "The seabird community fared somewhat better, though it too experienced significant declines. Several species that once nested on the main island now s..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 76
+      Context: "The seabird community fared somewhat better, though it too experienced significant declines. Several species that once nested on the main island now s..."
+
+Steadman (1991)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 129
+      Context: "The analysis of rat (R. exulans) abundance across all Anakena excavations (1986-2005) provides compelling evidence against the hypothesis that rats se..."
+
+Steiger (2022)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 147
+      Context: "Recent research has revealed surprising complexity in Rapa Nui's relationship with the El Niño-Southern Oscillation (ENSO), the dominant mode of inter..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 148
+      Context: "The precipitation mechanisms operating at Rapa Nui have been elucidated through recent research, which shows that rainfall is dominated by significant..."
+
+Stein (2024)
+  Occurrences: 4
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 155
+      Context: "A significant advancement in paleoclimate reconstruction techniques has recently emerged with the work of Stein et al. (2024), who have used hydrogen ..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 158
+      Context: "Rano Aroi's high elevation results in a distinct climate regime compared with the lower-elevation sites. However, it is precisely these differences th..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 185
+      Context: "The chronological framework for climate reconstructions on Rapa Nui, including the LIA drought, has been established through multiple dating technique..."
+    ... and 1 more occurrences
+
+Stenseth (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 11
+      Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+
+Stevenson (2002)
+  Occurrences: 4
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 11
+      Context: "Many others have made similar claims. In his study of ahu, Stevenson (2002:222) suggests that the largest and most complex structures "could only be b..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 14
+      Context: "The placement and orientation of moai on ahu further reinforces their role in overseeing ceremonies and communal gatherings—nearly all faced inland to..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 315
+      Context: "A more extensive variant, described as "veneer surfaces," features relatively uniform layers of rocks, 20-30 cm thick, spread across the ground surfac..."
+    ... and 1 more occurrences
+
+Stewart (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 85
+      Context: "In DiNapoli et al. (2021), we examined SPD calculations while accounting for uncertainty in both radiocarbon dates and demographic models. We found no..."
+
+Storey (2008)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 11
+      Context: "The animal component of Rapa Nui's subsistence system was relatively minimal. Archaeological investigations have consistently found only chicken (Gall..."
+
+Summerhayes (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 8
+      Context: "The islands of Wallacea and those adjacent to New Guinea in Near Oceania are visible primarily to one another. Inter-visibility, whether from the shor..."
+
+Summerhayes (2004)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 18
+      Context: "Voyaging skills led to the discovery and colonization of islands, and these early islanders sailed extensively to exchange pottery, obsidian, chert, a..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 18
+      Context: "Voyaging skills led to the discovery and colonization of islands, and these early islanders sailed extensively to exchange pottery, obsidian, chert, a..."
+
+Surovell (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 71
+      Context: "The theoretical foundation for using SPDs as demographic proxies rests on several key assumptions. First, the method assumes that sampling of archaeol..."
+
+Swift (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 121
+      Context: "The irreversibility of deforestation on Rapa Nui was significantly exacerbated by the introduction of the Pacific rat (Rattus exulans), which arrived ..."
+
+Tatte (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 103
+      Context: "Recent human genetics research supports the picture emerging of a Central Northern Outlier homeland in the steps leading to East Polynesian dispersal...."
+
+They (2014)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 98
+      Context: "Empirical data appear to bolster such a claim. Using correspondence analysis, Martinsson-Wallin and Wallin (2014) show that ahu can be grouped into se..."
+
+Thomas (1991)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 479
+      Context: "The apparent contradiction between ethnographic accounts and archaeological evidence may reflect the symbolic importance of mata'a beyond their practi..."
+
+Thomas (2022)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 92
+      Context: "Wilson’s (1985, 2012, 2014, 2018, 2021) re-writing of East Polynesian language and migration history identifies our “missing homeland” for several rea..."
+
+Thompson (2022)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 86
+      Context: "The origin and dispersal of Oceanic cultivars provide additional evidence for the history of Polynesian migration. A recent study by Thompson et al. (..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 89
+      Context: "A second dispersal pathway reveals evidence significant to questions of an East Polynesian Homeland. Based on morphological and genetic analyses, Thom..."
+
+Thompson (2023)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 90
+      Context: "In a second parallel study, Thomson et al. (2023) focus on the origins, domestication, and dispersal of breadfruit (Artocarpus spp.) across the Pacifi..."
+
+Thomson (1886)
+  Occurrences: 2
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 223
+      Context: "As early as 1722, Bouman noted that Rapanui brought chickens as gifts to Roggeveen's crew, writing that their boat received “18 chickens—big as well a..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 237
+      Context: "Chickens, especially hens, were highly valued for food, as trade items, and for use in ceremonies. Métraux notes that they were "the only domesticated..."
+
+Thomson (2023)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 90
+      Context: "In a second parallel study, Thomson et al. (2023) focus on the origins, domestication, and dispersal of breadfruit (Artocarpus spp.) across the Pacifi..."
+
+Tilburg (1987)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 407
+      Context: "Olivine-rich dunite and pyroxenite, although exceedingly rare in ahu contexts, have been documented in specialized ritual features integrated into spe..."
+
+Tilburg (1992)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 127
+      Context: "Given the labor-intensive nature of constructing moai, the quarry at Rano Raraku is a potential site where we expect to find such evidence: controlled..."
+
+Tilburg (2003)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 172
+      Context: "Van Tilburg (2003) has argued that hare paenga were occupied by high-ranking priests and chiefs. She bases this conclusion on both the structural comp..."
+
+Timpson (2021)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 85
+      Context: "In DiNapoli et al. (2021), we examined SPD calculations while accounting for uncertainty in both radiocarbon dates and demographic models. We found no..."
+
+Tromp (2020)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 24
+      Context: "The large number of Lapita individuals from Teouma also provides valuable insights into the lives of these early colonists. Many suffered high levels ..."
+
+Trosper (2001)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 39
+      Context: "It's worth noting that while costly signaling theory originated in economics, its applications span multiple disciplines, from anthropology to marketi..."
+
+Turner (1999)
+  Occurrences: 2
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 205
+      Context: "We see similar patterns in North America. The Pecos Pueblo series from New Mexico offers a vivid example of significant warfare and raiding in the Ame..."
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 205
+      Context: "We see similar patterns in North America. The Pecos Pueblo series from New Mexico offers a vivid example of significant warfare and raiding in the Ame..."
+
+Uehara (2010)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 10
+      Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+
+Vargas (1980)
+  Occurrences: 1
+  Locations:
+    - Chapter 11 - Rano Raraku.docx, paragraph 77
+      Context: "According to a report on the Easter Island Statue Project website (2009), Van Tilburg’s field recording methods have evolved to utilize more precise t..."
+
+Vogt (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 662
+      Context: "Archaeological research conducted by Burkhard Vogt and colleagues at Ava Ranga Uka A Toroke Hau contributes to our understanding of indigenous water m..."
+
+Voje (2009)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 11
+      Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+
+Wafer (1699)
+  Occurrences: 1
+  Locations:
+    - Chapter 3 - Rapa Nui and Europeans.docx, paragraph 14
+      Context: "Unfortunately, it is not clear from the notes whether the crew of the Batchelor’s Delight had encountered Rapa Nui. Wafer estimates that the island wa..."
+
+Wagner (2004)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 30
+      Context: "Configurational effects represent another crucial aspect of island biogeography theory. These effects describe how the spatial arrangement of islands ..."
+
+Walked (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 233
+      Context: "In our book The Statues That Walked (2011), we presented an account of the island that we labeled as “peaceable.” Intended to contrast against the tra..."
+
+Wallin (1993)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      Context: "On Rapa Nui, the entire complex is collectively known as an ahu.  The names for these complexes vary on other islands.  Elsewhere in the Pacific, thes..."
+
+Wallin (2011)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 214
+      Context: "The relationship between ahu and marine resources has been a focal point of scholarly discourse since the early archaeological investigations of the i..."
+
+Wealth (1981)
+  Occurrences: 1
+  Locations:
+    - Chapter 17 - Why Rapa Nui matters.docx, paragraph 79
+      Context: "The implications of this insight extend far beyond archaeological interest, directly challenging contemporary justifications for wealth concentration ..."
+
+Weisler (1994)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 45
+      Context: "The absence of pigs (Sus scrofa) and dogs (Canis lupus familiaris) on Rapa Nui represents a deviation from the typical Polynesian subsistence package,..."
+
+Weisler (1998)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 155
+      Context: "Regarding immediate Rapanui origins, recent research has led to a remarkable convergence of independent lines of evidence. Linguistic, genetic, and ar..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 196
+      Context: "Rapa Nui is a tiny, remote target in the vast southeastern Pacific. Voyage simulations have shown that even when sailing into the area, seafarers ofte..."
+
+Weisler (2012)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 92
+      Context: "Wilson’s (1985, 2012, 2014, 2018, 2021) re-writing of East Polynesian language and migration history identifies our “missing homeland” for several rea..."
+
+Whelan (2008)
+  Occurrences: 1
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 19
+      Context: "The formation of Hunga Tonga-Hunga Ha'apai provides a particularly instructive example of this process. In 2015, intense volcanic activity merged two ..."
+
+Whistler (1991)
+  Occurrences: 1
+  Locations:
+    - Chapter 6 - Environmental Transformation.docx, paragraph 18
+      Context: "Atholl Anderson (2009:748) further characterized this process as a “serial replication of agricultural landscapes” when Polynesian voyages carried an ..."
+
+White (2018)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 474
+      Context: "More recent use-wear studies have largely confirmed these findings while adding nuance. Torrence, Kononenko, and White (2018) analyzed twelve mata'a f..."
+
+Wilkinson (2001)
+  Occurrences: 1
+  Locations:
+    - Chapter 2 - History of Archaeological Research.docx, paragraph 125
+      Context: "As shown in time steps 1-5, where blue traits predominate, random sampling can drive fixation in small populations. Similarly, cultural drift can expl..."
+
+Willey (1953)
+  Occurrences: 1
+  Locations:
+    - Chapter 13 - Ahu and Community Structure.docx, paragraph 175
+      Context: "Communities, then, are empirically identifiable entities at the settlement level. The community is an aggregate composed of smaller-scale aggregates, ..."
+
+Williams (1966)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 63
+      Context: "The revival of group selection theory, long dismissed by evolutionary biologists following the critiques of Williams (1966) and others, was driven by ..."
+
+Williams (2012)
+  Occurrences: 1
+  Locations:
+    - Chapter 10 - Population.docx, paragraph 68
+      Context: "Summed probability distributions (SPDs) of radiocarbon dates have emerged as a proxy method for reconstructing demographic trends in prehistoric popul..."
+
+Wilmshurst (1997)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 125
+      Context: "Wilmshurst and colleagues (2008b) also sought to reevaluate Holdaway’s oldest sites by collecting additional rat bones for further dating. Like the ra..."
+
+Wilmshurst (1999)
+  Occurrences: 2
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 124
+      Context: "Matt McGlone, Janet Wilmshurst, and their colleagues developed an independent approach to resolving the chronology debate for Aotearoa (McGlone and Wi..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 125
+      Context: "Wilmshurst and colleagues (2008b) also sought to reevaluate Holdaway’s oldest sites by collecting additional rat bones for further dating. Like the ra..."
+
+Wilmshurst (2004)
+  Occurrences: 1
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 124
+      Context: "Matt McGlone, Janet Wilmshurst, and their colleagues developed an independent approach to resolving the chronology debate for Aotearoa (McGlone and Wi..."
+
+Wilson (1975)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 235
+      Context: "The conditions that favor group-level selection are precisely those that characterized Rapa Nui: small group size, limited intergroup migration, and i..."
+
+Wilson (2015)
+  Occurrences: 2
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 70
+      Context: "These conditions create what Wilson (2015) terms a "major evolutionary transition" scenario, where groups become vehicles of selection in their own ri..."
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 235
+      Context: "The conditions that favor group-level selection are precisely those that characterized Rapa Nui: small group size, limited intergroup migration, and i..."
+
+Winds (2000)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 78
+      Context: "Sahlins's framework is evident in Kirch’s interpretations of Pacific Island societies, particularly in works such as How Chiefs Became Kings (2010) an..."
+
+Winterhalder (1999)
+  Occurrences: 1
+  Locations:
+    - Chapter 16 - Explaining Rapa Nui.docx, paragraph 19
+      Context: "The third tradition, bet-hedging and risk management, frames monument construction as a form of insurance against environmental uncertainty (Halstead ..."
+
+Wolff (1948)
+  Occurrences: 1
+  Locations:
+    - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui.docx, paragraph 13
+      Context: "But what do we know about how the moai were made and transported? Over the years, numerous claims and speculations have been made about how these engi..."
+
+World (1970)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 225
+      Context: "Although not a missionary, Katherine Routledge was heavily influenced by missionary accounts during her fieldwork in 1914 and 1915. In 1919, she wrote..."
+
+Wozniak (2000)
+  Occurrences: 3
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 316
+      Context: "More complex installations, known as "stacked boulder concentrations," incorporate a rock veneer and additional stacked rocks, forming low windbreaks ..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 319
+      Context: "The distribution of these garden forms across the landscape suggests their association with topography, soil depth, and moisture availability. Intensi..."
+    - Chapter 7 - The Archaeological Record.docx, paragraph 320
+      Context: "With poor soils and no permanent streams for irrigation, Rapanui cultivators increasingly relied on lithic-mulched garden systems to sustain their pri..."
+
+Wozniak (2001)
+  Occurrences: 1
+  Locations:
+    - Chapter 9 - Subsistence and Resources.docx, paragraph 138
+      Context: "The protective functions of lithic mulching are operated through several interconnected mechanisms. The presence of a rock layer significantly altered..."
+
+Wright (2004)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 95
+      Context: "The story proved immensely popular, and the ecological catastrophe narrative began to take off in popular accounts and academic literature (Figure 14...."
+
+Wynne (2016)
+  Occurrences: 3
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 81
+      Context: "Recent surveys have identified a small number of native and possibly endemic arthropods that persist despite centuries of environmental change. A nati..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 81
+      Context: "Recent surveys have identified a small number of native and possibly endemic arthropods that persist despite centuries of environmental change. A nati..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 82
+      Context: "Cave habitats have proven critical refugia for Rapa Nui's invertebrates. A ground beetle (Anthribidae sp.) inhabits lava tubes and other subterranean ..."
+
+Yen (1988)
+  Occurrences: 1
+  Locations:
+    - Chapter 7 - The Archaeological Record.docx, paragraph 320
+      Context: "With poor soils and no permanent streams for irrigation, Rapanui cultivators increasingly relied on lithic-mulched garden systems to sustain their pri..."
+
+Zimple (1986)
+  Occurrences: 1
+  Locations:
+    - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 252
+      Context: "There is also evidence from the physical traits of the existing pre-contact skeletal material. For example, regional patterns exist for non-metric cra..."
+
+Zinger (2020)
+  Occurrences: 4
+  Locations:
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 65
+      Context: "Wilson’s research revising linguistic subgrouping provides a nested set of directional changes revealing a historical sequence of an early migration w..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 65
+      Context: "Wilson’s research revising linguistic subgrouping provides a nested set of directional changes revealing a historical sequence of an early migration w..."
+    - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 102
+      Context: "It is also worth noting that small islands with small populations are particularly vulnerable to dramatic changes, such as abandonment or population r..."
+    ... and 1 more occurrences
+
+Zylich (2014)
+  Occurrences: 2
+  Locations:
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 97
+      Context: "Rapa Nui lies within the South Pacific subtropical gyre, a region of relatively low biological productivity compared with coastal waters or upwelling ..."
+    - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 104
+      Context: "The marine invertebrates of Rapa Nui display the highest levels of endemism among the island's marine fauna, with several species found nowhere else o..."
+
+
+================================================================================
+AMBIGUOUS CITATIONS (multiple possible matches):
+--------------------------------------------------------------------------------
+
+
+Hunt (2006)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (2):
+    - Ancient DNA of the Pacific rat (Rattus exulans) from Rapa Nu...
+    - Late colonization of Easter island...
+
+Hunt (2007)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (3):
+    - Rethinking Easter Island's ecological catastrophe...
+    - Reply to Flenley and Bahn...
+    - Chronology, deforestation, and "collapse:" Evidence vs. fait...
+
+Lipo (2007)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (3):
+    - Chronology, deforestation, and "collapse:" Evidence vs. fait...
+    - Regular rates of popular culture change reflect random copyi...
+    - Cultural transmission theory and the archaeological record: ...
+
+Lipo (2009)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (2):
+    - 1680 and Rapa Nui Prehistory...
+    - Revisiting Rapa Nui (Easter Island) “Ecocide”...
+
+Hunt (2009)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (3):
+    - 1680 and Rapa Nui Prehistory...
+    - Revisiting Rapa Nui (Easter Island) “Ecocide”...
+    - Invasive rodents on islands: integrating historical and cont...
+
+Simpson (2018)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+  Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that c..."
+  Possible matches (3):
+    - Toki (adze) and pick production during peak moai (statue) ma...
+    - A collapsed narrative? Geochemistry and spatial distribution...
+    - Geochemical and radiometric analyses of archaeological remai...
+
+Wilson (2007)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 25
+  Context: "Such patterns align with alternative models of social organization. These include nested consensus-building, widespread distribution of specialized kn..."
+  Possible matches (2):
+    - The cost of useful knowledge and collective action in three ...
+    - Rethinking the theoretical foundation of sociobiology...
+
+Wilson (2007)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 25
+  Context: "Such patterns align with alternative models of social organization. These include nested consensus-building, widespread distribution of specialized kn..."
+  Possible matches (2):
+    - The cost of useful knowledge and collective action in three ...
+    - Rethinking the theoretical foundation of sociobiology...
+
+Dunnell (1992)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 36
+  Context: "Robert Dunnell (1992) further articulated this methodological challenge in an influential critique of archaeological reasoning and of archaeologists' ..."
+  Possible matches (3):
+    - The Notion Site...
+    - Archaeology and Evolutionary Science...
+    - Is a Scientific Archaeology Possible?...
+
+Dunnell (1992)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 37
+  Context: "Just as Merlin's pronouncements required no evidence beyond his mystical authority and are often unfalsifiable assertions that neither can be proven n..."
+  Possible matches (3):
+    - The Notion Site...
+    - Archaeology and Evolutionary Science...
+    - Is a Scientific Archaeology Possible?...
+
+Dunnell (1992)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 38
+  Context: "The Merlin syndrome extends beyond mere methodological oversight to reveal archaeology's more profound epistemological crisis: the persistent belief t..."
+  Possible matches (3):
+    - The Notion Site...
+    - Archaeology and Evolutionary Science...
+    - Is a Scientific Archaeology Possible?...
+
+Dunnell (1992)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 41
+  Context: "More insidiously, this reconstructionist imperative condemns archaeology to what Dunnell (1992) identifies as inevitable ethnocentrism. By requiring t..."
+  Possible matches (3):
+    - The Notion Site...
+    - Archaeology and Evolutionary Science...
+    - Is a Scientific Archaeology Possible?...
+
+Ayres (2000)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 53
+  Context: "Residue analysis identifies molecular compounds that persist for millennia on artifact surfaces, revealing their functions and uses with unprecedented..."
+  Possible matches (4):
+    - Late prehistoric-early historic Easter Island subsistence pa...
+    - Easter Island Obsidian Artifacts: Typology and Use-Wear...
+    - Analysis of cremations from Ahu Ko Te Riku...
+
+DiNapoli (2019)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 88
+  Context: "Evolutionary explanations explicitly acknowledge the contingent or historical nature of cultural change. Neiman (1995, p. 30) has suggested that "hist..."
+  Possible matches (3):
+    - The Ethnohistory of Freshwater Use on Rapa Nui (Easter Islan...
+    - Commentary: Rain, sun, soil, and sweat: A consideration of p...
+    - Rapa Nui (Easter Island) monument (ahu) locations explained ...
+
+Hunt (2010)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 117
+  Context: "Yet, the colonial impact extends beyond these material interventions. Europeans also imposed conceptual frameworks that have shaped understandings of ..."
+  Possible matches (2):
+    - Ecological catastrophe, collapse, and the myth of “Ecocide” ...
+    - Stylistic variability of stemmed obsidian tools (mata’a), fr...
+
+Lipo (2010)
+  Location: Chapter 1 - The Rapa Nui Enigma.docx, paragraph 117
+  Context: "Yet, the colonial impact extends beyond these material interventions. Europeans also imposed conceptual frameworks that have shaped understandings of ..."
+  Possible matches (2):
+    - Ecological catastrophe, collapse, and the myth of “Ecocide” ...
+    - Stylistic variability of stemmed obsidian tools (mata’a), fr...
+
+Ross (2004)
+  Location: Chapter 10 - Population.docx, paragraph 10
+  Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Islan..."
+  Possible matches (2):
+    - Booming and Crashing Populations and Easter Island...
+    - Demonstratives, local nouns and directionals in Oceanic lang...
+
+Kirch (1984)
+  Location: Chapter 10 - Population.docx, paragraph 11
+  Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+  Possible matches (3):
+    - The Evolution of Polynesian Chiefdoms...
+    - The evolution of the Polynesian chiefdoms...
+    - Polynesian outliers: the state of the art...
+
+Rull (2016)
+  Location: Chapter 10 - Population.docx, paragraph 11
+  Context: "Another common study category might be “Environmental Change Correlates with Collapse on Easter Island.” These papers are typically written by anthrop..."
+  Possible matches (2):
+    - Vegetation dynamics at Raraku Lake catchment (Easter Island)...
+    - Three millennia of climatic, ecological, and cultural change...
+
+Stevenson (1984)
+  Location: Chapter 10 - Population.docx, paragraph 19
+  Context: "By the 1980s, high estimates had become even more entrenched in the literature. Stevenson (1984) estimated the peak population at 11,000–12,000, based..."
+  Possible matches (2):
+    - Corporate Descent Group Structure in Easter Island Prehistor...
+    - Obsidian Procurement and Consumption on Easter Island...

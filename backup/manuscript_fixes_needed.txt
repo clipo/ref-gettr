@@ -1,0 +1,194 @@
+MANUSCRIPT FIXES NEEDED
+================================================================================
+
+This report lists citations in your manuscript that need attention.
+
+================================================================================
+HALLUCINATED/INCORRECT REFERENCES
+================================================================================
+These references do not exist and need to be removed or corrected.
+
+
+============================================================
+REMOVED: The archaeology of statues: New approaches to the study of monumental architecture
+Authors: Lipo, Carl P., Hunt, Terry L.
+Year: 2016
+Reason: Hallucinated reference - this paper does not exist
+
+This citation appears in the manuscript 11 times:
+------------------------------------------------------------
+
+Chapter: Chapter 14 - Community, Competition, and Cooperation.docx
+Paragraph: 188
+Context:
+  "It is helpful to question whether these claims of systematic pre-contact warfare are supported by archaeological evidence. Lipo and colleagues (2016) examined whether mata'a have features consistent with deadly weapons. The researchers used morphometrics, a quantitative analysis of form in terms of ..."
+
+Chapter: Chapter 15 - The Collapse Story.docx
+Paragraph: 18
+Context:
+  "The popular image of Rapa Nui's society descending into violent anarchy in which warriors battled over dwindling resources and even resorting to cannibalism is not borne out by archaeology. Comprehensive analyses of skeletal remains have found little evidence of lethal trauma or mass death that woul..."
+
+Chapter: Chapter 16 - Explaining Rapa Nui.docx
+Paragraph: 265
+Context:
+  "The archaeological record of Rapa Nui contradicts these predictions at nearly every point. Residential architecture shows no clear distinction between elites and commoners. While hare paenga (boat-shaped houses) are found near ahu, this pattern reflects the ahu's role as community centers near fresh..."
+
+Chapter: Chapter 16 - Explaining Rapa Nui.docx
+Paragraph: 296
+Context:
+  "Recent archaeological and paleodemographic research systematically contradicts these predictions. Population reconstructions show no pre-contact collapse. Demographic models suggest relatively stable populations until European contact, with a catastrophic decline occurring after 1722 due to introduc..."
+
+Chapter: Chapter 5 - Rapa Nui Origins and Colonization.docx
+Paragraph: 108
+Context:
+  "During our initial research on Rapa Nui, we assumed a relatively long chronology for the island, consistent with contemporary consensus in East Polynesia. Approximately 800 CE represents a plausible estimate of the time of initial human colonization. In 2004 and 2005, in collaboration with Sergio Ra..."
+
+Chapter: Chapter 5 - Rapa Nui Origins and Colonization.docx
+Paragraph: 109
+Context:
+  "Radiocarbon determinations from our Anakena Dune excavations yielded significantly more recent dates than anticipated (Hunt and Lipo 2006). Given our confidence in the stratigraphic integrity of the samples, we provide evidence for the island's initial colonization at approximately 1200 CE. To evalu..."
+
+Chapter: Chapter 5 - Rapa Nui Origins and Colonization.docx
+Paragraph: 117
+Context:
+  "Regarding our chronology for Rapa Nui, Kirch (2010; Kirch and McCoy 2023:76) has challenged our 1200 CE chronology, arguing that dates from earlier excavations at Anakena Dune by David Steadman and colleagues (1994) indicate colonization by at least 1000 CE. Notably, Kirch consistently overlooks tha..."
+
+Chapter: Chapter 7 - The Archaeological Record.docx
+Paragraph: 95
+Context:
+  "The morphological variability of pukao extends beyond simple size differences to encompass fundamental variations in form and construction techniques. While most pukao exhibit cylindrical bodies with oval cross-sections, their shapes range from true cylinders to truncated cones, with four specimens ..."
+
+Chapter: Chapter 7 - The Archaeological Record.docx
+Paragraph: 341
+Context:
+  "Obsidian was primarily used to produce sharp-edged tools, such as mata'a, scrapers, and expedient flake tools, which served various functional needs in Rapa Nui society (Mulrooney et al. 2014; Church and Ellis 1996). Mata'a, in particular, have been widely interpreted as weapons. However, microwear ..."
+
+Chapter: Chapter 7 - The Archaeological Record.docx
+Paragraph: 471
+Context:
+  "These findings were further reinforced by a subsequent morphometric study (Lipo et al., 2016), which employed geometric morphometrics to analyze outline shapes and tip angles for over 400 mata'a. This analysis conclusively demonstrated that mata'a lack design features typically associated with effec..."
+
+Chapter: Chapter 7 - The Archaeological Record.docx
+Paragraph: 664
+Context:
+  "The hydraulic features at Ava Ranga Uka A Toroke Hau include two dam-like structures and a constructed basin. While these constructions demonstrate the technical capabilities of Rapanui engineers, they should be viewed as adaptations to local hydrological conditions rather than innovations without p..."
+
+
+================================================================================
+YEAR DISCREPANCY SUMMARY
+================================================================================
+Review these entries where the same work appears with different years.
+Check the original source to confirm the correct publication year.
+
+
+Title: Collapse: How societies choose to fail or succeed
+Years found: 1995, 2005
+  - 2005: Authors = Diamond, Jared
+  - 2005: Authors = Diamond, J.
+  - 1995: Authors = Diamond, Jared
+
+Title: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter Island)
+Years found: 2009, 2012
+  - 2009: Authors = Hunt, Terry L., Lipo, Carl P.
+  - 2012: Authors = Hunt, T. L., Lipo, C. P.
+
+Title: Geochemical and radiometric analyses of archaeological remains from Easter Island's moai (statue) quarry reveal prehistoric timing, provenance, and use of fine-grain basaltic resources
+Years found: 2017, 2018
+  - 2017: Authors = Simpson, Dion F., Van Tilburg, Jo Anne
+  - 2018: Authors = Simpson, D.F., Van Tilburg, J.A.
+
+Title: Rapa Nui (Easter Island) monument (ahu) locations explained by freshwater sources
+Years found: 2018, 2019
+  - 2018: Authors = DiNapoli, Robert J., Lipo, Carl P.
+  - 2019: Authors = DiNapoli, Robert J., Lipo, Carl P.
+  - 2019: Authors = DiNapoli, R.J., Lipo, C.P.
+  - 2019: Authors = Lipo, Carl P., DiNapoli, Robert
+
+Title: The myth of AD 1680: New evidence from Hanga Ho'onu, Rapa Nui (Easter Island)
+Years found: 2010, 2014
+  - 2010: Authors = Mulrooney, M. A., Ladefoged, T. N.
+  - 2014: Authors = Mulrooney, Mara A., Ladefoged, Thegn N.
+
+Title: The mystery of Easter Island: The story of an expedition
+Years found: 1919, 1920
+  - 1919: Authors = Routledge, Katherine
+  - 1920: Authors = Routledge, Katherine
+
+Title: Easter Island Settlement Patterns in the Late Prehistoric and Protohistoric Periods
+Years found: 1973, 1976
+  - 1976: Authors = McCoy, Patrick C.
+  - 1973: Authors = McCoy, P.C.
+
+Title: Variation in Rapa Nui (Easter Island) land use indicates production and population peaks prior to European contact
+Years found: 2015, 2019
+  - 2015: Authors = Stevenson, C. M., Puleston, C. O.
+  - 2019: Authors = Stevenson, C.M., Puleston, C.O.
+
+Title: Health and diet of ancient Easter Islanders: Contribution of paleopathology, dental microwear and stable isotopes
+Years found: 2006, 2011
+  - 2011: Authors = Polet, C.
+  - 2006: Authors = Polet, C.
+
+Title: Te Pito te Henua or Easter Island
+Years found: 1889, 1891
+  - 1891: Authors = Thomson, William Judah
+  - 1891: Authors = Thomson, William J.
+  - 1891: Authors = Thompson, W. J.
+  - 1889: Authors = Thomson, William J.
+
+Title: La tierra de Hotu Matu\ꞌa: Historia, etnología, y lengua de la Isla de Pascua
+Years found: 1948, 1974
+  - 1974: Authors = Englert, Sebastian
+  - 1948: Authors = Englert, Sebastian
+
+Title: Megaliths and mariners: Experimental archaeology on Easter Island
+Years found: 2005, 2009
+  - 2009: Authors = Van Tilburg, J. A.
+  - 2005: Authors = Van Tilburg, Jo Anne, Ralston, Timothy
+
+Title: Weapons of war? Rapa Nui mata'a morphometric analyses
+Years found: 2010, 2016
+  - 2010: Authors = Lipo, Carl P., Hunt, Terry L.
+  - 2016: Authors = Lipo, Carl P., Hunt, Terry L.
+
+Title: The statues of Easter Island
+Years found: 1920, 1921
+  - 1920: Authors = Rivers, W.
+  - 1921: Authors = Balfour, H.
+
+Title: Reconstruction of the transport of moai
+Years found: 1990, 1995
+  - 1995: Authors = Pavel, P.
+  - 1990: Authors = Pavel, P.
+
+Title: On the road of the winds: An archaeological history of the Pacific Islands before European contact
+Years found: 2000, 2017
+  - 2000: Authors = Kirch, P. V.
+  - 2017: Authors = Kirch, Patrick V.
+
+Title: Drought, vegetation change, and human history on Rapa Nui (Isla de Pascua, Easter Island)
+Years found: 2005, 2008
+  - 2008: Authors = Mann, Daniel, Edwards, James
+  - 2005: Authors = Mann, Daniel, Edwards, James
+
+Title: The archaeology of Rapa Nui (Easter Island)
+Years found: 2016, 2017, 2018
+  - 2016: Authors = Lipo, Carl P., Hunt, Terry L.
+  - 2017: Authors = Hunt, Terry L., Lipo, Carl P.
+  - 2018: Authors = Hunt, Terry L., Lipo, Carl
+  - 2018: Authors = Hunt, T.L., Lipo, C.P.
+
+Title: Prehistoric agricultural production on Easter Island (Rapa Nui), Chile
+Years found: 2000, 2006
+  - 2006: Authors = Stevenson, C. M., Wozniak, J.
+  - 2000: Authors = Stevenson, C. M., Haoa, S.
+
+Title: Easter Island
+Years found: 1917, 1979
+  - 1979: Authors = McCoy, Patrick C.
+  - 1917: Authors = Routledge, S.
+
+Title: Nothing but stones? A review of the extent and technical efforts of prehistoric stone mulching on Rapa Nui
+Years found: 2004, 2023
+  - 2023: Authors = Bork, H. R., Mieth, A.
+  - 2004: Authors = Bork, Hans-Rudolf, Mieth, Andreas

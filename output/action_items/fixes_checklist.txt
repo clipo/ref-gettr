@@ -1,0 +1,102 @@
+MANUSCRIPT CITATION FIXES CHECKLIST
+==================================================
+
+Total fixes: 21
+
+==================================================
+
+
+Chapter 1 - The Rapa Nui Enigma
+-------------------------------
+
+[ ] Para 13: Hunt & Lipo (2009) should be (2010)
+    Search: "Hunt, 2006; Hunt and Lipo, 2007, 2010, 2011, 2013; Lipo and ..."
+
+[ ] Para 13: DiNapoli et al. (2018) should be (2019)
+    Search: "DiNapoli et al., 2020, 2021; Mulrooney, 2013; Puleston et al..."
+
+[ ] Para 115: Hunt & Lipo (2009) should be (2010)
+    Search: "Hunt and Lipo, 2010, 2011; Mulrooney et al., 2009..."
+
+
+Chapter 11 - Rano Raraku
+------------------------
+
+[ ] Para 135: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt 2005; Lipo et al. 2010; Morrison 2012..."
+
+[ ] Para 139: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt 2005). Investigations into moai transport methods demon..."
+
+[ ] Para 140: Hunt & Lipo (2009) should be (2010)
+    Search: "Hunt 2005; Lipo et al. 2010, 2013, 2021; Morrison 2012). The..."
+
+[ ] Para 140: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt 2005; Lipo et al. 2010, 2013, 2021; Morrison 2012..."
+
+
+Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui
+-----------------------------------------------------------
+
+[ ] Para 34: Thomson (1889) should be Thomson (1891)
+    Search: "Thomson (1889..."
+
+
+Chapter 14 - Community, Competition, and Cooperation
+----------------------------------------------------
+
+[ ] Para 241: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt and Lipo 2011; McCoy 1976; Morrison 2012; Stevenson 198..."
+
+
+Chapter 15 - The Collapse Story
+-------------------------------
+
+[ ] Para 30: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt & Lipo, 2012..."
+
+[ ] Para 32: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt & Lipo, 2012..."
+
+
+Chapter 16 - Explaining Rapa Nui
+--------------------------------
+
+[ ] Para 138: Hunt & Lipo (2012) should be (2010)
+    Search: "Hunt and Lipo 2006; Kennett et al. 2012; Wilmshurst et al. 2..."
+
+
+Chapter 2 - History of Archaeological Research
+----------------------------------------------
+
+[ ] Para 95: DiNapoli et al. (2018) should be (2019)
+    Search: "DiNapoli (2020) have explored the use of UAVs to document ah..."
+
+[ ] Para 207: Mulrooney et al. (2010) should be (2009)
+    Search: "Mulrooney, M., Puleston, C., Vitousek, P. M., & Chadwich, O...."
+
+[ ] Para 242: Thomson (1889) should be Thomson (1891)
+    Search: "Thomson, W. J. (1891). ‘Te Pito te Henua, or Easter Island’,..."
+
+
+Chapter 7 - The Archaeological Record
+-------------------------------------
+
+[ ] Para 194: Thomson (1889) should be Thomson (1891)
+    Search: "Thomson, 1889..."
+
+[ ] Para 364: Simpson et al. (2017) should be (2018)
+    Search: "Simpson et al. (2017..."
+
+[ ] Para 495: Simpson et al. (2017) should be (2018)
+    Search: "Simpson et al. 2017..."
+
+[ ] Para 599: Mulrooney et al. (2010) should be (2009)
+    Search: "Mulrooney et al. (2009, 2010..."
+
+[ ] Para 640: Mulrooney et al. (2010) should be (2009)
+    Search: "Mulrooney et al., 2009, 2010..."
+
+[ ] Para 684: Thomson (1889) should be Thomson (1891)
+    Search: "Thomson in 1886 produced one of the most detailed 19th-centu..."
+

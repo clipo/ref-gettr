@@ -1,0 +1,1496 @@
+REFERENCE ISSUES REPORT
+================================================================================
+
+YEAR DISCREPANCIES (Same title, different years)
+--------------------------------------------------------------------------------
+These entries have the same title but different publication years.
+One of the years is likely incorrect.
+
+
+Title: Collapse: How societies choose to fail or succeed
+Years found: 1995, 2005
+
+  Entry (Year: 2005, Line 60):
+    Authors: Diamond, Jared
+    Journal: N/A
+    Cited in manuscript (33 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 12
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 111
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      ... and 30 more
+
+  Entry (Year: 2005, Line 73):
+    Authors: Diamond, J.
+    Journal: N/A
+    Cited in manuscript (33 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 12
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 111
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      ... and 30 more
+
+  Entry (Year: 1995, Line 1238):
+    Authors: Diamond, Jared
+    Journal: N/A
+    Cited in manuscript (15 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      - Chapter 10 - Population.docx, paragraph 6
+      - Chapter 10 - Population.docx, paragraph 11
+      ... and 12 more
+
+Title: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter Island)
+Years found: 2009, 2012
+
+  Entry (Year: 2009, Line 255):
+    Authors: Hunt, Terry L., Lipo, Carl P.
+    Journal: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter Island)
+    Cited in manuscript (6 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 177
+      ... and 3 more
+
+  Entry (Year: 2012, Line 4355):
+    Authors: Hunt, T. L., Lipo, C. P.
+    Journal: Questioning Collapse: Human Resilience, Ecological Vulnerability, and the Aftermath of Empire
+    Cited in manuscript (11 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 175
+      - Chapter 11 - Rano Raraku.docx, paragraph 135
+      ... and 8 more
+
+Title: Geochemical and radiometric analyses of archaeological remains from Easter Island's moai (statue) quarry reveal prehistoric timing, provenance, and use of fine-grain basaltic resources
+Years found: 2017, 2018
+
+  Entry (Year: 2017, Line 360):
+    Authors: Simpson, Dion F., Van Tilburg, Jo Anne, Dussubieux, Laure
+    Journal: Journal of Pacific Archaeology
+    Cited in manuscript (4 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 217
+      - Chapter 7 - The Archaeological Record.docx, paragraph 364
+      ... and 1 more
+
+  Entry (Year: 2018, Line 5922):
+    Authors: Simpson, D.F., Van Tilburg, J.A., Dussubieux, L.
+    Journal: Journal of Pacific Archaeology
+    Cited in manuscript (17 times):
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 137
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 255
+      - Chapter 17 - Why Rapa Nui matters.docx, paragraph 77
+      ... and 14 more
+
+Title: Rapa Nui (Easter Island) monument (ahu) locations explained by freshwater sources
+Years found: 2018, 2019
+
+  Entry (Year: 2018, Line 820):
+    Authors: DiNapoli, Robert J., Lipo, Carl P., Brosnan, Timothy, Hunt, Terry L., Hixon, Sean
+    Journal: PLoS ONE
+    Cited in manuscript (8 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 84
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 267
+      - Chapter 15 - The Collapse Story.docx, paragraph 18
+      ... and 5 more
+
+  Entry (Year: 2019, Line 3898):
+    Authors: DiNapoli, Robert J., Lipo, Carl P., Brosnan, Tanya, Hunt, Terry L., Hixon, Sean, Morrison, Alex E., Becker, Matthew
+    Journal: PLOS ONE
+    Cited in manuscript (19 times):
+      - Chapter 10 - Population.docx, paragraph 122
+      - Chapter 11 - Rano Raraku.docx, paragraph 140
+      - Chapter 11 - Rano Raraku.docx, paragraph 141
+      ... and 16 more
+
+  Entry (Year: 2019, Line 3987):
+    Authors: DiNapoli, R.J., Lipo, C.P., Brosnan, T., Hunt, T.L., Hixon, S., Morrison, A.E., Becker, M.
+    Journal: PLOS ONE
+    Cited in manuscript (19 times):
+      - Chapter 10 - Population.docx, paragraph 122
+      - Chapter 11 - Rano Raraku.docx, paragraph 140
+      - Chapter 11 - Rano Raraku.docx, paragraph 141
+      ... and 16 more
+
+  Entry (Year: 2019, Line 4005):
+    Authors: Lipo, Carl P., DiNapoli, Robert, Zeferjahn, Tanya
+    Journal: PLOS One
+    Cited in manuscript (4 times):
+      - Chapter 11 - Rano Raraku.docx, paragraph 141
+      - Chapter 17 - Why Rapa Nui matters.docx, paragraph 51
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 172
+      ... and 1 more
+
+Title: The myth of AD 1680: New evidence from Hanga Ho'onu, Rapa Nui (Easter Island)
+Years found: 2010, 2014
+
+  Entry (Year: 2010, Line 1080):
+    Authors: Mulrooney, M. A., Ladefoged, T. N., Stevenson, C. M., Haoa, S.
+    Journal: Rapa Nui Journal
+    Cited in manuscript (5 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      - Chapter 10 - Population.docx, paragraph 122
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 207
+      ... and 2 more
+
+  Entry (Year: 2014, Line 7251):
+    Authors: Mulrooney, Mara A., Ladefoged, Thegn N., Stevenson, Christopher M., Haoa, Sonia
+    Journal: Rapa Nui Journal
+    Cited in manuscript (8 times):
+      - Chapter 13 - Ahu and Community Structure.docx, paragraph 67
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 99
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 224
+      ... and 5 more
+
+Title: The mystery of Easter Island: The story of an expedition
+Years found: 1920, 1919
+
+  Entry (Year: 1919, Line 1180):
+    Authors: Routledge, Katherine
+    Journal: N/A
+    Cited in manuscript (65 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 93
+      - Chapter 10 - Population.docx, paragraph 6
+      - Chapter 10 - Population.docx, paragraph 16
+      ... and 62 more
+
+  Entry (Year: 1920, Line 12141):
+    Authors: Routledge, Katherine
+    Journal: N/A
+    Cited in manuscript (7 times):
+      - Chapter 10 - Population.docx, paragraph 16
+      - Chapter 10 - Population.docx, paragraph 44
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 317
+      ... and 4 more
+
+Title: Easter Island Settlement Patterns in the Late Prehistoric and Protohistoric Periods
+Years found: 1976, 1973
+
+  Entry (Year: 1976, Line 1755):
+    Authors: McCoy, Patrick C.
+    Journal: N/A
+    Cited in manuscript (36 times):
+      - Chapter 10 - Population.docx, paragraph 18
+      - Chapter 10 - Population.docx, paragraph 25
+      - Chapter 10 - Population.docx, paragraph 44
+      ... and 33 more
+
+  Entry (Year: 1973, Line 11357):
+    Authors: McCoy, P.C.
+    Journal: N/A
+    Cited in manuscript (3 times):
+      - Chapter 8 - Chronology.docx, paragraph 14
+      - Chapter 8 - Chronology.docx, paragraph 87
+      - Chapter 8 - Chronology.docx, paragraph 92
+
+Title: Variation in Rapa Nui (Easter Island) land use indicates production and population peaks prior to European contact
+Years found: 2015, 2019
+
+  Entry (Year: 2015, Line 2239):
+    Authors: Stevenson, C. M., Puleston, C. O., Vitousek, P. M., Chadwick, O. A., Haoa, S., Ladefoged, T. N.
+    Journal: Proceedings of the National Academy of Sciences
+    Cited in manuscript (19 times):
+      - Chapter 10 - Population.docx, paragraph 76
+      - Chapter 10 - Population.docx, paragraph 88
+      - Chapter 10 - Population.docx, paragraph 122
+      ... and 16 more
+
+  Entry (Year: 2019, Line 5742):
+    Authors: Stevenson, C.M., Puleston, C.O., Vitousek, P.M., Chadwick, O.A., Haoa, S., Ladefoged, T.N.
+    Journal: Proceedings of the National Academy of Sciences
+    Cited in manuscript (13 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 185
+      - Chapter 10 - Population.docx, paragraph 122
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 226
+      ... and 10 more
+
+Title: Health and diet of ancient Easter Islanders: Contribution of paleopathology, dental microwear and stable isotopes
+Years found: 2006, 2011
+
+  Entry (Year: 2011, Line 2644):
+    Authors: Polet, C.
+    Journal: Bulletin of the Royal Belgian Institute of Natural Sciences
+    Cited in manuscript (15 times):
+      - Chapter 10 - Population.docx, paragraph 155
+      - Chapter 10 - Population.docx, paragraph 156
+      - Chapter 10 - Population.docx, paragraph 157
+      ... and 12 more
+
+  Entry (Year: 2006, Line 3168):
+    Authors: Polet, C.
+    Journal: Bulletins et Mémoires de la Société d'Anthropologie de Paris
+    Cited in manuscript (2 times):
+      - Chapter 10 - Population.docx, paragraph 215
+      - Chapter 10 - Population.docx, paragraph 251
+
+Title: Te Pito te Henua or Easter Island
+Years found: 1889, 1891
+
+  Entry (Year: 1891, Line 3060):
+    Authors: Thomson, William Judah
+    Journal: N/A
+    Cited in manuscript (33 times):
+      - Chapter 10 - Population.docx, paragraph 244
+      - Chapter 11 - Rano Raraku.docx, paragraph 39
+      - Chapter 11 - Rano Raraku.docx, paragraph 40
+      ... and 30 more
+
+  Entry (Year: 1891, Line 3069):
+    Authors: Thomson, William J.
+    Journal: Report of the U.S. National Museum for the Year Ending June 30, 1889
+    Cited in manuscript (33 times):
+      - Chapter 10 - Population.docx, paragraph 244
+      - Chapter 11 - Rano Raraku.docx, paragraph 39
+      - Chapter 11 - Rano Raraku.docx, paragraph 40
+      ... and 30 more
+
+  Entry (Year: 1891, Line 11681):
+    Authors: Thompson, W. J.
+    Journal: N/A
+    Cited in manuscript (1 times):
+      - Chapter 9 - Subsistence and Resources.docx, paragraph 33
+
+  Entry (Year: 1889, Line 12129):
+    Authors: Thomson, William J.
+    Journal: Report of the United States National Museum for the year ending June 30, 1889
+    Cited in manuscript (9 times):
+      - Chapter 10 - Population.docx, paragraph 15
+      - Chapter 10 - Population.docx, paragraph 39
+      - Chapter 10 - Population.docx, paragraph 40
+      ... and 6 more
+
+Title: La tierra de Hotu Matu\ꞌa: Historia, etnología, y lengua de la Isla de Pascua
+Years found: 1948, 1974
+
+  Entry (Year: 1974, Line 3357):
+    Authors: Englert, Sebastian
+    Journal: N/A
+    Cited in manuscript (1 times):
+      - Chapter 11 - Rano Raraku.docx, paragraph 55
+
+  Entry (Year: 1948, Line 5449):
+    Authors: Englert, Sebastian
+    Journal: N/A
+    Cited in manuscript (18 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 95
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 158
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 27
+      ... and 15 more
+
+Title: Megaliths and mariners: Experimental archaeology on Easter Island
+Years found: 2009, 2005
+
+  Entry (Year: 2009, Line 3550):
+    Authors: Van Tilburg, J. A.
+    Journal: Easter Island Statue Project
+    Cited in manuscript (4 times):
+      - Chapter 11 - Rano Raraku.docx, paragraph 76
+      - Chapter 11 - Rano Raraku.docx, paragraph 77
+      - Chapter 11 - Rano Raraku.docx, paragraph 140
+      ... and 1 more
+
+  Entry (Year: 2005, Line 11731):
+    Authors: Van Tilburg, Jo Anne, Ralston, Timothy
+    Journal: Onward and upward: Papers in honor of Clement W. Meighan
+    Cited in manuscript (7 times):
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 83
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 295
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 335
+      ... and 4 more
+
+Title: Weapons of war? Rapa Nui mata'a morphometric analyses
+Years found: 2010, 2016
+
+  Entry (Year: 2010, Line 3822):
+    Authors: Lipo, Carl P., Hunt, Terry L., Horneman, Robert
+    Journal: Antiquity
+    Cited in manuscript (16 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 112
+      - Chapter 11 - Rano Raraku.docx, paragraph 27
+      - Chapter 11 - Rano Raraku.docx, paragraph 135
+      ... and 13 more
+
+  Entry (Year: 2016, Line 6025):
+    Authors: Lipo, Carl P., Hunt, Terry L., Horneman, Rene, Bonhomme, Vincent
+    Journal: Antiquity
+    Cited in manuscript (11 times):
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 188
+      - Chapter 15 - The Collapse Story.docx, paragraph 18
+      - Chapter 16 - Explaining Rapa Nui.docx, paragraph 265
+      ... and 8 more
+
+Title: The statues of Easter Island
+Years found: 1920, 1921
+
+  Entry (Year: 1920, Line 4639):
+    Authors: Rivers, W.
+    Journal: Folklore
+    Cited in manuscript (2 times):
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 317
+      - Chapter 7 - The Archaeological Record.docx, paragraph 83
+
+  Entry (Year: 1921, Line 10340):
+    Authors: Balfour, H.
+    Journal: Folklore
+    Cited in manuscript (1 times):
+      - Chapter 7 - The Archaeological Record.docx, paragraph 83
+
+Title: Reconstruction of the transport of moai
+Years found: 1995, 1990
+
+  Entry (Year: 1995, Line 4763):
+    Authors: Pavel, P.
+    Journal: Easter Island Studies
+    Cited in manuscript (4 times):
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 102
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 335
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 73
+      ... and 1 more
+
+  Entry (Year: 1990, Line 6958):
+    Authors: Pavel, P.
+    Journal: State and Perspectives of Scientified Research in Easter Island Culture
+    Cited in manuscript (3 times):
+      - Chapter 12 - The Walking Moai and Rolling Pukao of Rapa Nui (1).docx, paragraph 71
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 73
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 227
+
+Title: On the road of the winds: An archaeological history of the Pacific Islands before European contact
+Years found: 2017, 2000
+
+  Entry (Year: 2000, Line 5511):
+    Authors: Kirch, P. V.
+    Journal: N/A
+    Cited in manuscript (15 times):
+      - Chapter 10 - Population.docx, paragraph 49
+      - Chapter 10 - Population.docx, paragraph 118
+      - Chapter 13 - Ahu and Community Structure.docx, paragraph 64
+      ... and 12 more
+
+  Entry (Year: 2017, Line 8749):
+    Authors: Kirch, Patrick V.
+    Journal: N/A
+    Cited in manuscript (10 times):
+      - Chapter 10 - Population.docx, paragraph 31
+      - Chapter 10 - Population.docx, paragraph 33
+      - Chapter 11 - Rano Raraku.docx, paragraph 140
+      ... and 7 more
+
+Title: Drought, vegetation change, and human history on Rapa Nui (Isla de Pascua, Easter Island)
+Years found: 2005, 2008
+
+  Entry (Year: 2008, Line 5937):
+    Authors: Mann, Daniel, Edwards, James, Chase, Julie, Beck, Warren, Reanier, Richard, Mass, Michele, Finney, Bruce, Loret, John
+    Journal: Quaternary Research
+    Cited in manuscript (12 times):
+      - Chapter 15 - The Collapse Story.docx, paragraph 12
+      - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 152
+      - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 153
+      ... and 9 more
+
+  Entry (Year: 2005, Line 11081):
+    Authors: Mann, Daniel, Edwards, James, Chase, Julie, Beck, Warren, Reanier, Richard, Mass, Michele, Finney, Bruce, Loret, John
+    Journal: Quaternary Research
+    Cited in manuscript (4 times):
+      - Chapter 15 - The Collapse Story.docx, paragraph 12
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 60
+      - Chapter 7 - The Archaeological Record.docx, paragraph 666
+      ... and 1 more
+
+Title: The archaeology of Rapa Nui (Easter Island)
+Years found: 2017, 2016, 2018
+
+  Entry (Year: 2016, Line 6087):
+    Authors: Lipo, Carl P., Hunt, Terry L.
+    Journal: The Oxford Handbook of Prehistoric Oceania
+    Cited in manuscript (11 times):
+      - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 188
+      - Chapter 15 - The Collapse Story.docx, paragraph 18
+      - Chapter 16 - Explaining Rapa Nui.docx, paragraph 265
+      ... and 8 more
+
+  Entry (Year: 2017, Line 9153):
+    Authors: Hunt, Terry L., Lipo, Carl P.
+    Journal: N/A
+    Cited in manuscript (4 times):
+      - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+      - Chapter 11 - Rano Raraku.docx, paragraph 140
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 200
+      ... and 1 more
+
+  Entry (Year: 2018, Line 11218):
+    Authors: Hunt, Terry L., Lipo, Carl
+    Journal: The Oxford Handbook of Prehistoric Oceania
+    Cited in manuscript (5 times):
+      - Chapter 16 - Explaining Rapa Nui.docx, paragraph 138
+      - Chapter 8 - Chronology.docx, paragraph 4
+      - Chapter 8 - Chronology.docx, paragraph 7
+      ... and 2 more
+
+  Entry (Year: 2018, Line 11239):
+    Authors: Hunt, T.L., Lipo, C.P.
+    Journal: The Oxford Handbook of Prehistoric Oceania
+    Cited in manuscript (5 times):
+      - Chapter 16 - Explaining Rapa Nui.docx, paragraph 138
+      - Chapter 8 - Chronology.docx, paragraph 4
+      - Chapter 8 - Chronology.docx, paragraph 7
+      ... and 2 more
+
+Title: Prehistoric agricultural production on Easter Island (Rapa Nui), Chile
+Years found: 2000, 2006
+
+  Entry (Year: 2006, Line 7228):
+    Authors: Stevenson, C. M., Wozniak, J., Haoa, S.
+    Journal: Antiquity
+    Cited in manuscript (17 times):
+      - Chapter 10 - Population.docx, paragraph 23
+      - Chapter 10 - Population.docx, paragraph 76
+      - Chapter 10 - Population.docx, paragraph 88
+      ... and 14 more
+
+  Entry (Year: 2000, Line 7507):
+    Authors: Stevenson, C. M., Haoa, S., Wozniak, J.
+    Journal: Antiquity
+    Cited in manuscript (16 times):
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 111
+      - Chapter 2 - History of Archaeological Research.docx, paragraph 241
+      - Chapter 7 - The Archaeological Record.docx, paragraph 59
+      ... and 13 more
+
+Title: Nothing but stones? A review of the extent and technical efforts of prehistoric stone mulching on Rapa Nui
+Years found: 2004, 2023
+
+  Entry (Year: 2023, Line 9880):
+    Authors: Bork, H. R., Mieth, A., Tschochner, B.
+    Journal: Rapa Nui Journal
+    Cited in manuscript (3 times):
+      - Chapter 6 - Environmental Transformation (1).docx, paragraph 32
+      - Chapter 6 - Environmental Transformation (1).docx, paragraph 33
+      - Chapter 6 - Environmental Transformation (1).docx, paragraph 34
+
+  Entry (Year: 2004, Line 10454):
+    Authors: Bork, Hans-Rudolf, Mieth, Andreas, Tschochner, Bernd
+    Journal: Rapa Nui Journal
+    Cited in manuscript (3 times):
+      - Chapter 7 - The Archaeological Record.docx, paragraph 321
+      - Chapter 7 - The Archaeological Record.docx, paragraph 670
+      - Chapter 9 - Subsistence and Resources.docx, paragraph 123
+
+
+================================================================================
+DUPLICATE AUTHOR+YEAR COMBINATIONS
+--------------------------------------------------------------------------------
+These entries have the same first author and year.
+Review to ensure these are distinct works.
+
+
+Diamond (2005) - 2 entries:
+
+  Title: Collapse: How societies choose to fail or succeed...
+  Line: 60
+  Journal: N/A
+
+  Title: Collapse: How Societies Choose to Fail or Succeed...
+  Line: 73
+  Journal: N/A
+
+Hunt (2006) - 3 entries:
+
+  Title: Rethinking the fall of Easter Island: New evidence points to an alternative expl...
+  Line: 98
+  Journal: American Scientist
+
+  Title: Late colonization of Easter island...
+  Line: 110
+  Journal: Science
+
+  Title: Late colonization of Easter Island...
+  Line: 127
+  Journal: Science
+
+Hunt (2013) - 2 entries:
+
+  Title: The Human Transformation of Rapa Nui (Easter Island, Pacific Ocean)...
+  Line: 140
+  Journal: Biodiversity and Societies in the Pacific Islands
+
+  Title: The human transformation of Easter Island: A case of preindustrial societal coll...
+  Line: 202
+  Journal: The Social Lives of Forests
+
+Lipo (2013) - 4 entries:
+
+  Title: The 'walking' megalithic statues (moai) of Easter Island...
+  Line: 156
+  Journal: Journal of Archaeological Science
+
+  Title: The 'walking' megalithic statues (moai) of Easter Island...
+  Line: 171
+  Journal: Journal of Archaeological Science
+
+  Title: The ‘Walking’ Megalithic Statues (Moai) of Easter Island...
+  Line: 186
+  Journal: Journal of Archaeological Science
+
+  Title: The 'walking' megalithic statues (moai) of Easter Island...
+  Line: 216
+  Journal: Journal of Archaeological Science
+
+Hunt (2009) - 3 entries:
+
+  Title: Revisiting Rapa Nui (Easter Island) “Ecocide”...
+  Line: 231
+  Journal: Pacific Science
+
+  Title: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter ...
+  Line: 255
+  Journal: Ecological catastrophe, collapse, and the myth of “Ecocide” on Rapa Nui (Easter Island)
+
+  Title: Revisiting Rapa Nui (Easter Island) "ecocide"...
+  Line: 271
+  Journal: Pacific Science
+
+Mulrooney (2013) - 2 entries:
+
+  Title: An island-wide assessment of the chronology of settlement and land use on Rapa N...
+  Line: 317
+  Journal: Journal of Archaeological Science
+
+  Title: An island-wide assessment of the chronology of settlement and land use on Rapa N...
+  Line: 333
+  Journal: Journal of Archaeological Science
+
+Wilson (2007) - 2 entries:
+
+  Title: The cost of useful knowledge and collective action in three fisheries...
+  Line: 385
+  Journal: Fish and Fisheries in the Global Commons: Persistent Challenges and New Opportunities
+
+  Title: Rethinking the theoretical foundation of sociobiology...
+  Line: 400
+  Journal: The Quarterly Review of Biology
+
+Dunnell (1992) - 3 entries:
+
+  Title: The Notion Site...
+  Line: 433
+  Journal: Space, Time and Archaeological Landscapes
+
+  Title: Archaeology and Evolutionary Science...
+  Line: 449
+  Journal: Quandaries and Quests: Visions of Archaeology's Future
+
+  Title: Is a Scientific Archaeology Possible?...
+  Line: 463
+  Journal: Metaarchaeology
+
+Ayres (2000) - 3 entries:
+
+  Title: Late prehistoric-early historic Easter Island subsistence patterns...
+  Line: 652
+  Journal: Easter Island Archaeology: Research on Early Rapanui Culture
+
+  Title: Easter Island Obsidian Artifacts: Typology and Use-Wear...
+  Line: 668
+  Journal: Easter Island Archaeology: Research on Early Rapanui Culture
+
+  Title: Analysis of cremations from Ahu Ko Te Riku...
+  Line: 684
+  Journal: Easter Island Archaeology: Research on Early Rapanui Culture
+
+Englert (1970) - 2 entries:
+
+  Title: Island at the Center of the World: New Light on Easter Island...
+  Line: 837
+  Journal: N/A
+
+  Title: Island at the Center of the World: New Light on Easter Island...
+  Line: 851
+  Journal: N/A
+
+Maude (1981) - 2 entries:
+
+  Title: Slavers in Paradise: The Peruvian Labour Trade in Polynesia, 1862-1864...
+  Line: 895
+  Journal: N/A
+
+  Title: Slavers in Paradise: The Peruvian Slave Trade in Polynesia, 1862-1864...
+  Line: 904
+  Journal: N/A
+
+Hunt (2011) - 4 entries:
+
+  Title: Walking Statues: Easter Island’s complex history...
+  Line: 944
+  Journal: Nature
+
+  Title: The Statues That Walked: Unraveling the Mystery of Easter Island...
+  Line: 956
+  Journal: N/A
+
+  Title: Easter Island's complex history...
+  Line: 974
+  Journal: Nature
+
+  Title: The Statues that Walked: Unraveling the Mystery of Easter Island...
+  Line: 1047
+  Journal: N/A
+
+Wilmshurst (2011) - 2 entries:
+
+  Title: High-precision radiocarbon dating shows recent and rapid initial human colonizat...
+  Line: 986
+  Journal: Proceedings of the National Academy of Sciences
+
+  Title: High-precision radiocarbon dating shows recent and rapid initial colonisation of...
+  Line: 1017
+  Journal: Proceedings of the National Academy of Sciences
+
+Rieth (2011) - 2 entries:
+
+  Title: A radiocarbon chronology for late colonization of East Polynesia...
+  Line: 1003
+  Journal: Journal of Archaeological Science
+
+  Title: The 13th century Polynesian colonization of Hawai'i Island...
+  Line: 1032
+  Journal: Journal of Archaeological Science
+
+Mulrooney (2010) - 2 entries:
+
+  Title: The myth of AD 1680: New evidence from Hanga Ho'onu, Rapa Nui (Easter Island)...
+  Line: 1080
+  Journal: Rapa Nui Journal
+
+  Title: Empirical assessment of a pre-European societal collapse on Rapa Nui (Easter Isl...
+  Line: 1116
+  Journal: The Gotland Papers: Selected Papers from the VII International Conference on Easter Island and the Pacific
+
+Routledge (1919) - 2 entries:
+
+  Title: The Mystery of Easter Island...
+  Line: 1166
+  Journal: N/A
+
+  Title: The mystery of Easter Island: The story of an expedition...
+  Line: 1180
+  Journal: N/A
+
+Bahn (1992) - 2 entries:
+
+  Title: Easter Island, Earth Island...
+  Line: 1189
+  Journal: N/A
+
+  Title: Easter Island Earth Island: A message from our past for the future of our planet...
+  Line: 1203
+  Journal: N/A
+
+Diamond (1995) - 2 entries:
+
+  Title: Easter's end...
+  Line: 1227
+  Journal: Discover
+
+  Title: Collapse: How Societies Choose to Fail or Succeed...
+  Line: 1238
+  Journal: N/A
+
+Kirch (1984) - 3 entries:
+
+  Title: The Evolution of Polynesian Chiefdoms...
+  Line: 1434
+  Journal: N/A
+
+  Title: The evolution of the Polynesian chiefdoms...
+  Line: 1444
+  Journal: N/A
+
+  Title: The Evolution of the Polynesian Chiefdoms...
+  Line: 1453
+  Journal: N/A
+
+Stevenson (1984) - 5 entries:
+
+  Title: Corporate Descent Group Structure in Easter Island Prehistory...
+  Line: 1584
+  Journal: N/A
+
+  Title: Obsidian sources and usage on Easter Island...
+  Line: 1594
+  Journal: Review of the Polynesian Society
+
+  Title: The hydration dating of Easter Island obsidians...
+  Line: 1609
+  Journal: Rapa Nui Journal
+
+  Title: Obsidian Procurement and Consumption on Easter Island...
+  Line: 1622
+  Journal: Archaeology in Oceania
+
+  Title: Obsidian hydration dating of the Rock Art...
+  Line: 1637
+  Journal: Rapa Nui Journal
+
+Van Tilburg (1994) - 3 entries:
+
+  Title: Easter Island: Archaeology, Ecology, and Culture...
+  Line: 1711
+  Journal: N/A
+
+  Title: Easter Island: Archaeology, Ecology, and Culture...
+  Line: 1726
+  Journal: N/A
+
+  Title: Easter Island: Archaeology, Ecology, and Culture...
+  Line: 1735
+  Journal: N/A
+
+Mccoy (1976) - 3 entries:
+
+  Title: Easter Island Settlement Patterns in the Late Prehistoric and Protohistoric Peri...
+  Line: 1755
+  Journal: N/A
+
+  Title: Stone-lined earth ovens on Easter Island: Types, distribution, and patterning...
+  Line: 1766
+  Journal: Asian and Pacific Archaeology Series
+
+  Title: Rapa Nui...
+  Line: 1778
+  Journal: The prehistory of Polynesia
+
+Dinapoli (2020) - 2 entries:
+
+  Title: Factors Influencing the Construction of Monumental Architecture: A Rapa Nui (Eas...
+  Line: 1813
+  Journal: N/A
+
+  Title: A model-based approach to the tempo of “collapse”: The case of Rapa Nui (Easter ...
+  Line: 1825
+  Journal: Journal of Archaeological Science
+
+Kirch (2007) - 5 entries:
+
+  Title: The growth and collapse of Pacific Island societies: Archaeological and demograp...
+  Line: 1965
+  Journal: N/A
+
+  Title: Three Islands and an Archipelago: Reciprocal Interactions between Humans and Isl...
+  Line: 2010
+  Journal: Earth and Environmental Science Transactions of the Royal Society of Edinburgh
+
+  Title: Hawaii as a model system for human ecodynamics...
+  Line: 2023
+  Journal: American Anthropologist
+
+  Title: Reconfiguring the Hawaiian cultural sequence: results of re-dating the Halawa Du...
+  Line: 2037
+  Journal: Journal of the Polynesian Society
+
+  Title: Advances in Polynesian prehistory: A review and assessment of the past decade (1...
+  Line: 2051
+  Journal: Journal of Archaeological Research
+
+Stevenson (2013) - 6 entries:
+
+  Title: Managed agricultural production in the Vaitea region of Rapa Nui, Chile...
+  Line: 2085
+  Journal: Prehistoric Marine Resource Use in the Indo-Pacific Regions
+
+  Title: Prehistoric Obsidian Exchange on Rapa Nui...
+  Line: 2151
+  Journal: The Journal of Island and Coastal Archaeology
+
+  Title: Chronology of modifications in platform architecture: An obsidian hydration stud...
+  Line: 2171
+  Journal: Archaeology in Oceania
+
+  Title: Prehistoric settlement chronology on Rapa Nui, Chile: obsidian hydration dating ...
+  Line: 2187
+  Journal: N/A
+
+  Title: Obsidian hydration dating at 30: Status of a simple yet not easily understood da...
+  Line: 10527
+  Journal: N/A
+
+  Title: A chronometric tool for Hawaiian archaeology: The hydration dating of Pu'u Wa'aw...
+  Line: 10535
+  Journal: Journal of Archaeological Science
+
+Ladefoged (2013) - 3 entries:
+
+  Title: The distribution of rock gardens on Rapa Nui (Easter Island) as determined from ...
+  Line: 2100
+  Journal: Journal of Archaeological Science
+
+  Title: The distribution of rock gardens on Rapa Nui (Easter Island) as determined from ...
+  Line: 2116
+  Journal: Journal of Archaeological Science
+
+  Title: Agricultural potential and actualized development in Hawai'i: an airborne LiDAR ...
+  Line: 2132
+  Journal: Journal of Archaeological Science
+
+Stevenson (2015) - 2 entries:
+
+  Title: Variation in Rapa Nui (Easter Island) land use indicates production and populati...
+  Line: 2239
+  Journal: Proceedings of the National Academy of Sciences
+
+  Title: Modeling regional interaction networks in prehistoric Easter Island...
+  Line: 2265
+  Journal: 10th ASMOSIA International Conference on Interdisciplinary Studies on Ancient Stone
+
+Lipo (2021) - 3 entries:
+
+  Title: Population structure drives cultural diversity in finite populations: A hypothes...
+  Line: 2288
+  Journal: PLoS ONE
+
+  Title: Population, Monumentality, and Leadership on Rapa Nui: An Agent-Based Model of C...
+  Line: 2320
+  Journal: Journal of Archaeological Science
+
+  Title: Local spatial organization of umu cooking features at Anakena, Rapa Nui...
+  Line: 4037
+  Journal: The archaeology of food: Identity, politics, and ideology in the prehistoric and historic past
+
+Hunt (2008) - 3 entries:
+
+  Title: Evidence for a Shorter Chronology on Rapa Nui (Easter Island)...
+  Line: 2423
+  Journal: The Journal of Island and Coastal Archaeology
+
+  Title: Revisiting Rapa Nui’s “cryptic” colonization: a critique of long chronology assu...
+  Line: 2447
+  Journal: Rapa Nui Journal
+
+  Title: Evidence for a shorter chronology on Rapa Nui (Easter Island)...
+  Line: 2461
+  Journal: Journal of Island Coastal Archaeology
+
+Collerson (2007) - 2 entries:
+
+  Title: Stone adze compositions and the extent of ancient Polynesian voyaging and trade...
+  Line: 2483
+  Journal: Science
+
+  Title: Stone adze compositions and the extent of ancient Polynesian voyaging and trade...
+  Line: 2496
+  Journal: Science (New York, N.Y.)
+
+Polet (2011) - 2 entries:
+
+  Title: Health and diet of ancient Easter Islanders: Contribution of paleopathology, den...
+  Line: 2644
+  Journal: Bulletin of the Royal Belgian Institute of Natural Sciences
+
+  Title: The impact of gender, age, social status and spatial distribution on the ancient...
+  Line: 2657
+  Journal: La Pratique de l’Espace en Océanie: Découverte, Appropriation et Émergence des Systèmes Sociaux Traditionnels / Spatial Dynamics in Oceania
+
+Seelenfreund (2000) - 2 entries:
+
+  Title: Color symbolism in Easter Island burial practices...
+  Line: 2746
+  Journal: Easter Island archaeology: Research on early Rapanui culture
+
+  Title: Easter Island burial practices...
+  Line: 2761
+  Journal: Easter Island archaeology: Research on early Rapanui culture
+
+Gill (1993) - 2 entries:
+
+  Title: Human osteology of Rapanui...
+  Line: 2795
+  Journal: Easter Island Studies
+
+  Title: Human osteology of Rapa Nui...
+  Line: 2808
+  Journal: Easter Island Studies: Contributions to the History of Rapanui in Memory of William T. Mulloy
+
+Roggeveen (1722) - 2 entries:
+
+  Title: Extract from the official log of the voyage of Mynheer Jacob Roggeveen...
+  Line: 2820
+  Journal: The voyage of Captain Don Felipe González to Easter Island, 1770-1
+
+  Title: The Journal of Jacob Roggeveen...
+  Line: 2833
+  Journal: N/A
+
+Murrill (1968) - 2 entries:
+
+  Title: Cranial and Postcranial Skeletal Remains from Easter Island...
+  Line: 2842
+  Journal: N/A
+
+  Title: A comparison of the Rotuman and Easter Island crania...
+  Line: 2851
+  Journal: University of California Publications in Archaeology and Ethnology
+
+Stefan (1999) - 2 entries:
+
+  Title: Craniometric variation and homogeneity in prehistoric Rapa Nui regional populati...
+  Line: 2863
+  Journal: American Journal of Physical Anthropology
+
+  Title: Craniometric variation and homogeneity in prehistoric/protohistoric Rapa Nui (Ea...
+  Line: 2876
+  Journal: American Journal of Physical Anthropology
+
+Baker (1997) - 2 entries:
+
+  Title: A Modification of Results of the Osteological Analysis of the Norwegian Expediti...
+  Line: 2894
+  Journal: Rapa Nui Journal
+
+  Title: Demographic patterns of the Rapa Nui skeletal population...
+  Line: 2923
+  Journal: American Journal of Physical Anthropology
+
+Gill (1997) - 3 entries:
+
+  Title: Easter Island origins: Implications of osteological findings...
+  Line: 2908
+  Journal: Rapa Nui Journal
+
+  Title: Easter Island: Implications of osteological findings...
+  Line: 2937
+  Journal: Rapa Nui Journal
+
+  Title: Rapanui origins: implications of skeletal and dental morphology...
+  Line: 2966
+  Journal: Rapa Nui Journal
+
+Chapman (1998) - 2 entries:
+
+  Title: Estimation of Stature for the Prehistoric/Protohistoric Rapanui...
+  Line: 2981
+  Journal: Journal of the Polynesian Society
+
+  Title: Sex ratios in prehistoric Rapa Nui: A bioarchaeological perspective...
+  Line: 2994
+  Journal: Rapa Nui Journal
+
+Thomson (1891) - 2 entries:
+
+  Title: Te Pito te Henua or Easter Island...
+  Line: 3060
+  Journal: N/A
+
+  Title: Te Pito te Henua, or Easter Island...
+  Line: 3069
+  Journal: Report of the U.S. National Museum for the Year Ending June 30, 1889
+
+Polet (2006) - 6 entries:
+
+  Title: Ostéobiographie du squelette d'Ahu Motu Toremo Hiva (île de Pâques, Chili)...
+  Line: 3122
+  Journal: Anthropologica et Præhistorica
+
+  Title: Indicateurs de stress dans un échantillon d'anciens Pascuans...
+  Line: 3134
+  Journal: Antropo
+
+  Title: Indicateurs de stress dans un échantillon d’anciens Pascuans...
+  Line: 3146
+  Journal: Antropo
+
+  Title: Ostéobiographie du squelette d’Ahu Motu Toremo Hiva (île de Pâques, Chili)...
+  Line: 3157
+  Journal: Anthropologica et Præhistorica
+
+  Title: Health and diet of ancient Easter Islanders: Contribution of paleopathology, den...
+  Line: 3168
+  Journal: Bulletins et Mémoires de la Société d'Anthropologie de Paris
+
+  Title: Adult leprosy on Easter Island: A probable late introduction by Europeans...
+  Line: 3181
+  Journal: International Journal of Osteoarchaeology
+
+Gioncada (2010) - 2 entries:
+
+  Title: The volcanic rocks of Easter Island (Chile) and their use for the Moai sculpture...
+  Line: 3241
+  Journal: European Journal of Mineralogy
+
+  Title: The volcanic rocks of Easter Island (Chile) and their use for the Moai sculpture...
+  Line: 3260
+  Journal: European Journal of Mineralogy
+
+Lipo (2025) - 2 entries:
+
+  Title: The walking <i>moai</i> hypothesis: Archaeological evidence, experimental valida...
+  Line: 3310
+  Journal: Journal of Archaeological Science
+
+  Title: The walking moai hypothesis: Archaeological evidence, experimental validation, a...
+  Line: 3336
+  Journal: Journal of Archaeological Science
+
+Van Tilburg (1998) - 2 entries:
+
+  Title: Double canoes on Easter Island? Reassessing the Orongo petroglyph evidence...
+  Line: 3367
+  Journal: Easter Island and east Polynesian prehistory
+
+  Title: Experimental archaeology on easter island...
+  Line: 3379
+  Journal: Rapa Nui Journal
+
+Heyerdahl (1961) - 3 entries:
+
+  Title: Surface Artifacts...
+  Line: 3405
+  Journal: Archaeology of Easter Island
+
+  Title: An Introduction to Easter Island...
+  Line: 3419
+  Journal: Archaeology of Easter Island
+
+  Title: Archaeology of Easter Island. Reports of the Norwegian Archaeological Expedition...
+  Line: 3435
+  Journal: N/A
+
+Ferdon (1961) - 3 entries:
+
+  Title: The ceremonial site of Orongo...
+  Line: 3445
+  Journal: Reports of the Norwegian Archaeological Expedition to Easter Island and the East Pacific Volume 1: Archaeology of Easter Island
+
+  Title: A summary of the excavated record of Easter Island prehistory...
+  Line: 3459
+  Journal: N/A
+
+  Title: Stone houses in the terraces of Site E-21...
+  Line: 3473
+  Journal: Reports of the Norwegian Archaeological Expedition to Easter Island and the East Pacific Volume 1: Archaeology of Easter Island
+
+Van Tilburg (2009) - 2 entries:
+
+  Title: Megaliths and mariners: Experimental archaeology on Easter Island...
+  Line: 3550
+  Journal: Easter Island Statue Project
+
+  Title: Easter Island: The Archaeology of Rapanui...
+  Line: 3559
+  Journal: N/A
+
+Van Tilburg (2019) - 3 entries:
+
+  Title: The Statues of Rano Raraku: Past, Present, Future...
+  Line: 3572
+  Journal: N/A
+
+  Title: Visualizing Rapa Nui: Comparative Cartography, Archaeological Object Description...
+  Line: 3597
+  Journal: Easter Island and the Pacific: Cultural and environmental dynamics
+
+  Title: Visualizing Rapa Nui: Comparative Cartography, Archaeological Object Deseription...
+  Line: 3616
+  Journal: Easter Island and the Pacific: Cultural and environmental dynamics
+
+Sherwood (2019) - 2 entries:
+
+  Title: New excavations in Easter Island's statue quarry: Soil fertility, site formation...
+  Line: 3581
+  Journal: Journal of Archaeological Science
+
+  Title: New excavations in Easter Island's statue quarry: Soil fertility, site formation...
+  Line: 3635
+  Journal: Journal of Archaeological Science
+
+Ayres (1995) - 2 entries:
+
+  Title: Geiseler's Easter Island Report: An 1880s Anthropological Account...
+  Line: 3703
+  Journal: Asian and Pacific Archaeology Series 12
+
+  Title: Geiseler’s Easter Island Report: An 1880s anthropological account...
+  Line: 3722
+  Journal: Asian and Pacific Archaeology Series
+
+
+================================================================================
+ENTRIES WITH POTENTIAL ISSUES
+--------------------------------------------------------------------------------
+These entries have patterns that might indicate problems.
+
+
+Title: Analysis of cremations from Ahu Ko Te Riku
+Authors: Ayres, W. S., Saleeby, B.
+Year: 2000
+Line in RIS: 684
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (10 times):
+  - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 53
+    Context: "Residue analysis identifies molecular compounds that persist for millennia on artifact surfaces, revealing their functions and uses with unprecedented specificity. On Rapa Nui, such approaches have id..."
+  - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 144
+    Context: "Ayres, W.S., Spear, R.L., Beardsley, F.R., 2000. Easter Island Obsidian Artifacts: Typology and Use-Wear, in: Stevenson, C.M., Ayres, W.S. (Eds.), Easter Island Archaeology: Research on Early Rapanui ..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 154
+    Context: "Burials on Rapa Nui are found in several distinct contexts. Many burials were placed within ahu platforms. In the early period (c. 13th–15th centuries), small stone-lined cists were built at the rear ..."
+
+Title: The simple economics of Easter Island: A Ricardo-Malthus model of renewable resource use
+Authors: Brander, James A, Taylor, M Scott
+Year: 1998
+Line in RIS: 1247
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (1 times):
+  - Chapter 10 - Population.docx, paragraph 10
+    Context: "A common type of study on Rapa Nui’s demographic history falls under what might be called “Mathematical Models of Demographic Collapse on Easter Island.” These papers, typically authored by mathematic..."
+
+Title: Ancestry-specific recent effective population size in the Americas
+Authors: Browning, S. R., Browning, B. L., Daviglus, M. L., Durazo-Arvizu, R. A., Schneiderman, N., Kaplan, R. C., Laurie, C. C.
+Year: 2018
+Line in RIS: 2388
+Issues:
+  - Journal article missing page numbers and DOI
+Cited in manuscript (1 times):
+  - Chapter 10 - Population.docx, paragraph 103
+    Context: "In 2022, Ioannidis and colleagues published a follow-up analysis that both defended their earlier work against criticism and provided additional demographic insights using identity-by-descent (IBD) se..."
+
+Title: Ancestry-specific analyses of genome-wide data confirm the settlement sequence of Polynesia
+Authors: Ioannidis, A. G., Blanco-Portillo, J., Hagelberg, E., Rodríguez-Rodríguez, J. E., Fox, K., Hill, A. V. S., Bustamante, C. D., Feldman, M. W., Mentzer, A. J., Moreno-Estrada, A.
+Year: 2022
+Line in RIS: 2405
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (5 times):
+  - Chapter 10 - Population.docx, paragraph 107
+    Context: "As Ioannidis et al. (2022) note, to compute the actual population size from Ne, one must account for the fact that multiple generations are alive at any one time (children, parents, and grandparents) ..."
+  - Chapter 10 - Population.docx, paragraph 110
+    Context: "Figure 10.7. Rapa Nui (Easter Island) single generation effective population size inferred from Polynesian IBD segments. The graph illustrates the effective historical Polynesian population size (Ne) ..."
+  - Chapter 10 - Population.docx, paragraph 113
+    Context: "Ioannidis et al. (2022) addressed this question and the criticism from Huang et al. (2022), who suggested that ongoing gene flow between islands might have occurred. Using the F4-statistic, a robust m..."
+
+Title: Evidence for a shorter chronology on Rapa Nui (Easter Island)
+Authors: Hunt, T. L., Lipo, C. P.
+Year: 2008
+Line in RIS: 2461
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (6 times):
+  - Chapter 10 - Population.docx, paragraph 107
+    Context: "As Ioannidis et al. (2022) note, to compute the actual population size from Ne, one must account for the fact that multiple generations are alive at any one time (children, parents, and grandparents) ..."
+  - Chapter 11 - Rano Raraku.docx, paragraph 79
+    Context: "n 2000, Britton Shepardson, then a graduate student at the University of Hawai'i working under the supervision of Terry Hunt, began systematic survey work on Rapa Nui that would become the foundation ..."
+  - Chapter 8 - Chronology.docx, paragraph 117
+    Context: "Synthesizing reliable chronometric data—primarily high-quality radiocarbon dates subjected to Bayesian analysis—reveals a compressed but dynamic cultural sequence on Rapa Nui (Figure 8.4). As discusse..."
+
+Title: Genetic estimates of the initial peopling of Polynesian islands actually reflect later inter-island contacts
+Authors: Huang, Y., Carmi, S., Reich, D., Ringbauer, H.
+Year: 2022
+Line in RIS: 2471
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (1 times):
+  - Chapter 10 - Population.docx, paragraph 113
+    Context: "Ioannidis et al. (2022) addressed this question and the criticism from Huang et al. (2022), who suggested that ongoing gene flow between islands might have occurred. Using the F4-statistic, a robust m..."
+
+Title: Costs of reproduction and ageing in the human female
+Authors: Jasienska, G.
+Year: 2020
+Line in RIS: 2633
+Issues:
+  - Journal article missing page numbers and DOI
+Cited in manuscript (1 times):
+  - Chapter 10 - Population.docx, paragraph 154
+    Context: "Nutritional status profoundly influences female fecundity through complex neuroendocrine pathways. Even moderate energetic stress can disrupt ovulation by suppressing hypothalamic gonadotropin-releasi..."
+
+Title: Human osteology of Rapa Nui
+Authors: Gill, G. W., Owsley, D. W.
+Year: 1993
+Line in RIS: 2808
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (4 times):
+  - Chapter 10 - Population.docx, paragraph 203
+    Context: "Life expectancy calculations should be approached cautiously due to the potential for preservation and sampling biases. However, Gill and Owsley (1993) estimated that average life expectancy at birth ..."
+  - Chapter 10 - Population.docx, paragraph 233
+    Context: "Skeletal evidence indicates the presence of significant regional population structure on Rapa Nui. Gill and Owsley (1993) documented remarkable differences in the frequencies of certain skeletal anoma..."
+  - Chapter 10 - Population.docx, paragraph 247
+    Context: "Traumatic injuries among ancient Rapanui were relatively rare. A systematic study of skeletal remains found only a 2-3% incidence of trauma lesions, and significantly, most of those injuries were heal..."
+
+Title: Experimental archaeology on easter island
+Authors: Van Tilburg, Jo Anne Van, Ralston, Ted
+Year: 1998
+Line in RIS: 3379
+Issues:
+  - Journal article missing page numbers and DOI
+Cited in manuscript (7 times):
+  - Chapter 11 - Rano Raraku.docx, paragraph 43
+    Context: "In 1914, Katherine Routledge arrived from England as the leader of the Mana Expedition.  Her archaeological work at Rano Raraku provided the first comprehensive survey and mapping of the moai quarry (..."
+  - Chapter 11 - Rano Raraku.docx, paragraph 53
+    Context: "During the same period as the Franco-Belgian expedition, the Chilean government took formal steps to protect the island's archaeological heritage. In January 1935, Chile declared Rapa Nui a National P..."
+  - Chapter 11 - Rano Raraku.docx, paragraph 55
+    Context: "For Rano Raraku specifically, Englert (1974:166) counted 276 statues on the volcano's slopes, distinguishing 193 complete or nearly complete examples and 83 in the initial phases of construction. He (..."
+
+Title: Ecological Catastrophe and Collapse: The Myth of 'Ecocide' on Rapa Nui (Easter Island)
+Authors: Hunt, Terry L., Lipo, Carl Philipp
+Year: 2012
+Line in RIS: 4344
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (11 times):
+  - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 13
+    Context: "While compelling as a parable for contemporary environmental crises, this so-called “collapse” narrative simplifies a much more complex history that continues to be reassessed through archaeological r..."
+  - Chapter 1 - The Rapa Nui Enigma.docx, paragraph 175
+    Context: "Hunt, T.L., Lipo, C.P., 2012. Ecological catastrophe, collapse, and the myth of “ecocide” on Rapa Nui (Easter Island), in: McAnany, P.A., Yoffee, N. (Eds.), Questioning Collapse: Human Resilience, Eco..."
+  - Chapter 11 - Rano Raraku.docx, paragraph 135
+    Context: "The identification of 30 quarrying foci or workshops, often delineated by geological boundaries and characterized by clusters of redundant activity sets, suggests that sections of the quarry were clai..."
+
+Title: Exploring landscapes on Easter Island (Rapanui) with geoarchaeological studies: settlement, subsistence, and environmental changes
+Authors: Wozniak, JA
+Year: 2003
+Line in RIS: 5075
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (4 times):
+  - Chapter 13 - Ahu and Community Structure.docx, paragraph 180
+    Context: "Additional surveys have been conducted on Rapa Nui to document settlement patterns, although they have varied significantly in scope and attention to detail. Some researchers have employed distributio..."
+  - Chapter 13 - Ahu and Community Structure.docx, paragraph 182
+    Context: "As shown in the right panel of Figure 13.30, archaeological materials exhibit continuous distributions with varying densities, ranging from intense concentrations to sparse scatterings. These gradual ..."
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 90
+    Context: "Joan Wozniak (1998, 1999,  2003) documented the archaeological practice of lithic mulch gardens, a form of soil enrichment in which fresh volcanic rocks are intentionally placed on agricultural fields..."
+
+Title: Paisajes de Construcción en Rapa Nui
+Authors: Hamilton, Sue, Richards, Colin, Welham, Kate
+Year: 2008
+Line in RIS: 5332
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+
+Title: The archaeology of statues: New approaches to the study of monumental architecture
+Authors: Lipo, Carl P., Hunt, Terry L.
+Year: 2016
+Line in RIS: 6055
+Issues:
+  - Potentially vague/generic title pattern: ^The archaeology of.*new
+Cited in manuscript (11 times):
+  - Chapter 14 - Community, Competition, and Cooperation.docx, paragraph 188
+    Context: "It is helpful to question whether these claims of systematic pre-contact warfare are supported by archaeological evidence. Lipo and colleagues (2016) examined whether mata'a have features consistent w..."
+  - Chapter 15 - The Collapse Story.docx, paragraph 18
+    Context: "The popular image of Rapa Nui's society descending into violent anarchy in which warriors battled over dwindling resources and even resorting to cannibalism is not borne out by archaeology. Comprehens..."
+  - Chapter 16 - Explaining Rapa Nui.docx, paragraph 265
+    Context: "The archaeological record of Rapa Nui contradicts these predictions at nearly every point. Residential architecture shows no clear distinction between elites and commoners. While hare paenga (boat-sha..."
+
+Title: Geiseler's Easter Island report: An 1880s anthropological account
+Authors: Ayers, William S., Ayers, Gabriella S.
+Year: 1995
+Line in RIS: 6798
+Issues:
+  - Journal article missing page numbers and DOI
+Cited in manuscript (2 times):
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 15
+    Context: "A substantial methodological advancement emerged with the 1882 German expedition aboard the gunboat Hyäne. Though primarily conceived as an ethnographic collecting mission, the expedition undertook li..."
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 155
+    Context: "Ayers, W. S., & Ayers, G. S. (1995). ‘Geiseler’s Easter Island report: An 1880s anthropological account’, Asian and Pacific Archaeology Series, 12. Honolulu: University of Hawaii Press...."
+
+Title: Explaining Spatial and Temporal Patterns of Energy Expenditure on Rapa Nui (Easter Island)
+Authors: Shephardson, Britton L.
+Year: 2006
+Line in RIS: 7652
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (2 times):
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 150
+    Context: "Our field programs have made significant contributions to the development of the next generation of archaeologists specializing in Rapa Nui. Several of our archaeological field school participants hav..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 18
+    Context: "The current inventory of moai on Rapa Nui is derived from several decades of systematic documentation, which has produced a comprehensive database of 961 documented statues. This inventory originated ..."
+
+Title: A review and analysis of Easter Island’s traditional and artisan fisheries
+Authors: Castilla, Juan Carlos, Yáñez, Eleuterio, Silva, Claudio, Fernández, Miriam
+Year: 2014
+Line in RIS: 8512
+Issues:
+  - Journal article missing page numbers and DOI
+Cited in manuscript (2 times):
+  - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 99
+    Context: "Modern research indicates that Rapa Nui's marine ecosystems face significant pressure from overfishing and habitat degradation, with populations of lobsters and certain reef fish showing marked declin..."
+  - Chapter 4 - The Natural World of Rapa Nui.docx, paragraph 102
+    Context: "Beyond the nearshore reef environment, the open waters surrounding Rapa Nui supported populations of large, fast-moving pelagic fish that represented a more challenging but potentially more rewarding ..."
+
+Title: Synthesis of the state of knowledge about species richness of macroalgae, macroinvertebrates and fishes in coastal and oceanic waters of Easter and Salas y Gómez islands
+Authors: Fernández, Miriam, Pappalardo, Paula, Rodríguez-Ruiz, Montserrat C., Castilla, Juan Carlos
+Year: 2014
+Line in RIS: 8531
+Issues:
+  - Journal article missing page numbers and DOI
+
+Title: Models of initial colonization in Polynesia
+Authors: Anderson, Atholl
+Year: 2003
+Line in RIS: 8663
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (2 times):
+  - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 2
+    Context: "The Polynesian discovery and colonization of Rapa Nui are among the final chapters of the human settlement of the vast Pacific. This remarkable episode begins with modern humans in early eastward move..."
+  - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 31
+    Context: "Polynesia–from Samoa and Tonga in the west, north to Hawai`i, south to Aotearoa, and east to remote Rapa Nui–is vast: about equivalent to the size of the entire North Atlantic Ocean (Figure 5.6). Roug..."
+
+Title: Differential reliability of 14C AMS ages of Rattus exulans bone gelatin in south Pacific prehistory
+Authors: Anderson, Atholl
+Year: 2000
+Line in RIS: 8759
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (1 times):
+  - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 8
+    Context: "The islands of Wallacea and those adjacent to New Guinea in Near Oceania are visible primarily to one another. Inter-visibility, whether from the shore or from watercraft between islands (Kealy et al...."
+
+Title: Pamwak rockshelter: a Pleistocene site on Manus Island, Papua New Guinea
+Authors: Fredericksen, Clayton, Spriggs, Matthew, Ambrose, Wallace
+Year: 1993
+Line in RIS: 9238
+Issues:
+  - Journal article missing volume and DOI
+
+Title: The Prehistory of New Zealand
+Authors: Davidson, Janet
+Year: 1984
+Line in RIS: 9278
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (1 times):
+  - Chapter 5 - Rapa Nui Origins and Colonization.docx, paragraph 119
+    Context: "Research parallel to ours on Rapa Nui was underway to resolve the chronology of Aotearoa and to shed light on the critical issues involved in the reliable use of radiocarbon dating. Three chronologies..."
+
+Title: Preliminary Multi-scalar Survey of the Southwest Section of the Ara Moai 2013
+Authors: Hamilton, Sue, Pakomio, Francisca, Thomas, Mike Seager, Shaw, Lawrence, Stanford, Adam, Welham, Kate, Whitehouse, Ruth
+Year: 2013
+Line in RIS: 10274
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (12 times):
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 93
+    Context: "Technological applications have transformed archaeological research methodologies on Rapa Nui. Jo Anne Van Tilburg's ongoing Rapa Nui Statue Project has employed photogrammetry and three-dimensional s..."
+  - Chapter 2 - History of Archaeological Research.docx, paragraph 187
+    Context: "Hamilton, S. (2013). ‘Rapa Nui (Easter Island)’s Stone Worlds’, Archaeology International, 16...."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 58
+    Context: "The strong correlation between dimensional measurements validates our volumetric approach and highlights the standardized proportions that characterize Moai design. Despite this standardization, suffi..."
+
+Title: Isla de Pascua obsidian
+Authors: Bird, J. Roger
+Year: 1988
+Line in RIS: 10490
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (4 times):
+  - Chapter 7 - The Archaeological Record.docx, paragraph 328
+    Context: "The study of Rapa Nui's obsidian sources has revealed aspects of raw material procurement, with four primary sources identified across the island: Motu Iti, Rano Kau I (also known as Te Manavai), Rano..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 329
+    Context: "Motu Iti, distinguished by its 1.5 km offshore location, offers abundant high-quality obsidian. Acquiring obsidian from this islet posed some logistical challenges, but archaeological evidence suggest..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 332
+    Context: "On the slopes of Rano Kau, two distinct obsidian deposits have been identified through geological surveys and archaeological investigation. Rano Kau I (Te Manavai), located on the northeast flank of t..."
+
+Title: Provenance studies on Easter Island obsidian: An archaeological application
+Authors: Beardsley, Felicia, Goles, Gordon G., Ayres, William S.
+Year: 1991
+Line in RIS: 10515
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (4 times):
+  - Chapter 7 - The Archaeological Record.docx, paragraph 328
+    Context: "The study of Rapa Nui's obsidian sources has revealed aspects of raw material procurement, with four primary sources identified across the island: Motu Iti, Rano Kau I (also known as Te Manavai), Rano..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 332
+    Context: "On the slopes of Rano Kau, two distinct obsidian deposits have been identified through geological surveys and archaeological investigation. Rano Kau I (Te Manavai), located on the northeast flank of t..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 339
+    Context: "To better understand the dynamics of obsidian use on Rapa Nui, researchers have employed a range of analytical techniques to characterize source materials and trace their movement across archaeologica..."
+
+Title: Provenance study of lithic materials in Micronesia
+Authors: Ayres, William S., Goles, Gordon G., Beardsley, Felicia R.
+Year: 1997
+Line in RIS: 10605
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (3 times):
+  - Chapter 7 - The Archaeological Record.docx, paragraph 363
+    Context: "Building upon this interpretation, Ayres et al. (1997) examined the widespread distribution of basalt adzes sourced from Rua Tokitoki, suggesting that this distribution pattern could indicate a centra..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 425
+    Context: "The spatial distribution of adzes across Rapa Nui suggests that they were ubiquitous tools used by all communities. Chemical sourcing analysis reinforces the understanding that tools such as adzes fro..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 426
+    Context: "Such open or shared access systems have parallels in the exploitation of other lithic materials on the island, including obsidian, red scoria, and Rano Raraku tuff. This suggests a consistent pattern ..."
+
+Title: Multi-scalar Survey of the Southwestern Ara Moai between Ahu Hanga Tetenga and Ahu Hoa Anga Vaka A Tua Poi 2014
+Authors: Hamilton, Sue, Avaka, Julio Haoa, Keir, Aly, Thomas, Mike Seager, Steele, Charlene, Welham, Kate, Whitehouse, Ruth
+Year: 2014
+Line in RIS: 10658
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (3 times):
+  - Chapter 7 - The Archaeological Record.docx, paragraph 386
+    Context: "Puna Pau, located in the southwestern sector of the island, is the island’s single largest red scoria quarry.  As discussed below, it is a major, but not the only, source of the island’s 98 pukao and ..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 399
+    Context: "Red scoria is prominently featured in ahu architecture and serves multiple functions. Dressed blocks fashioned from Puna Pau scoria were incorporated into the front facings of ahu platforms, creating ..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 400
+    Context: "Beyond its practical applications, archaeological evidence suggests that red scoria, particularly from Puna Pau, held symbolic meaning. This connection is evidenced by its presence in ahu crematoria, ..."
+
+Title: Lunar calendar in rongorongo texts and rock art of Easter Island
+Authors: Horley, P.
+Year: 2011
+Line in RIS: 10955
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (3 times):
+  - Chapter 7 - The Archaeological Record.docx, paragraph 572
+    Context: "An overlap between rongorongo and rock art lies in calendrics. Among the rongorongo texts, the most comprehensible portion is the so-called “Mamari lunar calendar” – a sequence of glyphs on the Mamari..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 573
+    Context: "Another possible astronomical petroglyph is a carving of what appears to be the full moon, with its characteristic “face” or markings. Sometimes, the Rapanui likened the full moon’s pattern to a human..."
+  - Chapter 7 - The Archaeological Record.docx, paragraph 575
+    Context: "In sum, while rongorongo and petroglyphs are distinct forms of expression. One is an actual script with (presumably) linguistic content. The other is a more pictorial, non-linear art form. They share ..."
+
+Title: The archaeology of Rapa Nui (Easter Island)
+Authors: Hunt, T.L., Lipo, C.P.
+Year: 2018
+Line in RIS: 11239
+Issues:
+  - Journal article missing volume and DOI
+Cited in manuscript (5 times):
+  - Chapter 16 - Explaining Rapa Nui.docx, paragraph 138
+    Context: "The archaeological records of these two islands could not be more different. Both were colonized around 750 BP from similar parent populations in central Polynesia, and both founding populations share..."
+  - Chapter 8 - Chronology.docx, paragraph 4
+    Context: "The challenge of building robust chronologies can be particularly acute in island contexts, where isolation can amplify both the effects of dating errors and their interpretive consequences. Small fou..."
+  - Chapter 8 - Chronology.docx, paragraph 7
+    Context: "Understanding the mechanisms by which humans adapt to environmental constraints, develop new technologies, and organize social relations requires moving beyond simple documentation of presence or abse..."
+
+Title: Mangaia, Cook Islands: An Outline of the Archaeological Research
+Authors: Evans, C.
+Year: 1965
+Line in RIS: 11337
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (3 times):
+  - Chapter 8 - Chronology.docx, paragraph 14
+    Context: "Subsequent decades have seen a proliferation of radiocarbon dates, but there has been little systematic evaluation of their reliability. Too often, researchers have cherry-picked dates that supported ..."
+  - Chapter 8 - Chronology.docx, paragraph 87
+    Context: "The wild inconsistency in early published rates reveals the fundamental flaws in the method. Evans (1965) proposed a rate of 11.00 μ²/1000 years, while McCoy (1973) used 5.06 μ²/1000 years—a differenc..."
+  - Chapter 8 - Chronology.docx, paragraph 92
+    Context: "Figure 8.7. Published obsidian hydration rates for Rapa Nui from 1965 to 2013, showing the systematic decline in rates over time. Early rates varied wildly (Evans 1965: 11.0 μ²/1000 years; McCoy 1973:..."
+
+Title: Sweet Potato Post-harvest Assessment: Experiences from East Africa
+Authors: Rees, Debbie, van Oirschot, Quirien, Kapinga, Regina
+Year: 2003
+Line in RIS: 12093
+Issues:
+  - Journal article missing volume and DOI
+  - Journal article missing page numbers and DOI
+Cited in manuscript (4 times):
+  - Chapter 6 - Environmental Transformation (1).docx, paragraph 13
+    Context: "By 1868, Palmer visited the island and observed ‘‘boles of large trees, Edwardsia, coco palm, and hibiscus, decaying in some places’’ (Palmer, 1870, p. 168). As coconut trees were not introduced until..."
+  - Chapter 6 - Environmental Transformation (1).docx, paragraph 64
+    Context: "Meith and Bork (2010) further challenge evidence for rat impacts by drawing an ecological comparison with Jubaea chilensis palms in central Chile. They argue that in La Campana National Park, northwes..."
+  - Chapter 9 - Subsistence and Resources.docx, paragraph 110
+    Context: "The hypothesis that palm trees played a central role in the diet of ancient Rapanui has gained some attention in archaeological and paleoecological discourse. Proponents of this view, notably Bork and..."

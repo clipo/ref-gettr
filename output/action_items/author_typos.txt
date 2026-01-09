@@ -1,0 +1,51 @@
+AUTHOR NAME TYPOS TO FIX
+========================
+
+Use Find & Replace in Word (Ctrl+H / Cmd+H)
+Note: Review context before replacing - some may be intentional
+
+CONFIRMED TYPOS:
+----------------
+
+1. Meith → Mieth (5 occurrences)
+   - Chapter 6: paragraphs 56, 58, 59, 64, 67
+
+2. Ayers → Ayres (7 occurrences)
+   - Chapter 2: paragraphs 15, 155
+   - Chapter 6: paragraph 15
+   - Chapter 8: paragraphs 87, 92
+   - Chapter 13: paragraphs 21, 128
+
+3. Metraux → Métraux (21 occurrences) [accent missing]
+   - Chapter 1: para 99
+   - Chapter 5: para 197
+   - Chapter 7: paras 429, 491, 155, 158
+   - Chapter 11: paras 49, 50, 52
+   - Chapter 12: paras 20, 36, 49, 334
+   - Chapter 13: paras 34, 36, 50, 75, 76, 161, 216
+   - Chapter 14: para 163
+   - Chapter 16: paras 278, 282
+
+4. Timpson → Simpson (3 occurrences)
+   - Chapter 10: paragraphs 71, 74, 85
+
+5. Seelenfreud → Seelenfreund (2 occurrences)
+   - Chapter 7: paragraphs 155, 158
+
+6. Lafoged → Ladefoged (1 occurrence)
+   - Chapter 10: paragraph 51
+
+7. Reith → Rieth (1 occurrence)
+   - Chapter 5: paragraph 46
+
+REVIEW NEEDED (may be different authors):
+-----------------------------------------
+
+Thompson - Mixed results, review each:
+   - "Stith Thompson" (Chapter 5, paras 69-70) - CORRECT, different author (folklorist)
+   - "Thompson et al. 2022/2023" (Chapter 5, paras 86-90) - Check if this is a real paper
+   - "Thompson (1891)" (Chapter 9, para 33) - Should be "Thomson (1891)"
+
+================================================================================
+SUMMARY: ~40 typos to fix
+================================================================================
